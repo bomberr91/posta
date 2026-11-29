@@ -1,17 +1,3 @@
-{"tipo": "errore-riserva", "provider": "plugsky", "modello": "plugsky-micro", "errore": "contesto", "codice": 400, "tentativo": 3, "quando": "2026-11-27 10:38:21"}
-{"tipo": "errore-riserva", "provider": "routeway", "modello": "gemma-4-26b-a4b-it-chimerax:free", "errore": "contesto", "codice": 400, "tentativo": 4, "quando": "2026-11-27 10:38:25"}
-{"tipo": "errore-riserva", "provider": "freeai", "modello": "qwen7b", "errore": "contesto", "codice": 400, "tentativo": 5, "quando": "2026-11-27 10:38:28"}
-{"tipo": "fallita", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "riserva", "quando": "2026-11-27 10:38:28"}
-{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "riserva", "provider": "blockrun", "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "ms": 15696, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-27 10:38:52"}
-{"tipo": "errore-riserva", "provider": "mistral", "modello": "codestral-latest", "errore": "altro", "codice": 422, "tentativo": 1, "quando": "2026-11-27 10:40:23"}
-{"tipo": "errore-riserva", "provider": "opencode", "modello": "glm-5.3-flash-free", "errore": "altro", "codice": 400, "tentativo": 2, "quando": "2026-11-27 10:40:25"}
-{"tipo": "errore-riserva", "provider": "llmtr", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "errore": "quota", "codice": 429, "tentativo": 3, "quando": "2026-11-27 10:40:27"}
-{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 21270, "tentativi": 4, "risparmio_car": 10503, "quando": "2026-11-27 10:40:42"}
-{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 7679, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-27 10:40:53"}
-{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 4859, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-27 10:41:01"}
-{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 6023, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-27 10:41:10"}
-{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 6807, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-27 10:41:21"}
-{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 4851, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-27 10:41:29"}
 {"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 11660, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-27 10:41:44"}
 {"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 5418, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-27 10:41:53"}
 {"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 6468, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-27 10:42:02"}
@@ -148,3 +134,17 @@
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "altro", "codice": 400, "tentativo": 2, "quando": "2026-11-29 18:42:14"}
 {"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 3, "quando": "2026-11-29 18:42:15"}
 {"tipo": "errore-riserva", "provider": "simplellm", "modello": "free-Llama-3.1-8B-Instruct", "errore": "contesto", "codice": 429, "tentativo": 4, "quando": "2026-11-29 18:42:17"}
+{"tipo": "errore-riserva", "provider": "pollinations", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 5, "quando": "2026-11-29 18:42:21"}
+{"tipo": "fallita", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "riserva", "quando": "2026-11-29 18:42:21"}
+{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-11-29 18:42:37"}
+{"tipo": "errore-riserva", "provider": "simplellm", "modello": "free-Llama-3.1-8B-Instruct", "errore": "contesto", "codice": 429, "tentativo": 2, "quando": "2026-11-29 18:42:40"}
+{"tipo": "errore-riserva", "provider": "pollinations", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 3, "quando": "2026-11-29 18:42:45"}
+{"tipo": "errore-riserva", "provider": "plugsky", "modello": "plugsky-micro", "errore": "contesto", "codice": 400, "tentativo": 4, "quando": "2026-11-29 18:42:49"}
+{"tipo": "errore-riserva", "provider": "blockrun", "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "errore": "passeggero", "codice": 503, "tentativo": 5, "quando": "2026-11-29 18:42:51"}
+{"tipo": "fallita", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "riserva", "quando": "2026-11-29 18:42:51"}
+{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-11-29 18:43:05"}
+{"tipo": "errore-riserva", "provider": "simplellm", "modello": "free-Llama-3.1-8B-Instruct", "errore": "contesto", "codice": 429, "tentativo": 2, "quando": "2026-11-29 18:43:06"}
+{"tipo": "errore-riserva", "provider": "pollinations", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 3, "quando": "2026-11-29 18:43:08"}
+{"tipo": "errore-riserva", "provider": "plugsky", "modello": "plugsky-micro", "errore": "contesto", "codice": 400, "tentativo": 4, "quando": "2026-11-29 18:43:10"}
+{"tipo": "errore-riserva", "provider": "routeway", "modello": "gemma-4-26b-a4b-it-chimerax:free", "errore": "contesto", "codice": 400, "tentativo": 5, "quando": "2026-11-29 18:43:12"}
+{"tipo": "fallita", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "riserva", "quando": "2026-11-29 18:43:12"}
