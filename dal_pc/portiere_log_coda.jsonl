@@ -1,4 +1,3 @@
-{"tipo": "errore-riserva", "provider": "blockrun", "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "errore": "passeggero", "codice": 503, "tentativo": 5, "quando": "2026-11-29 18:19:48"}
 {"tipo": "fallita", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "riserva", "quando": "2026-11-29 18:19:48"}
 {"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "motore-mappato", "modello": "auto/best-reasoning", "ms": 23511, "quando": "2026-11-29 18:20:14"}
 {"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "motore-mappato", "modello": "auto/best-reasoning", "ms": 6546, "quando": "2026-11-29 18:38:27"}
@@ -148,3 +147,4 @@
 {"tipo": "errore-riserva", "provider": "typhoon", "modello": "typhoon-v2.5-30b-a3b-instruct", "errore": "altro", "codice": 422, "tentativo": 2, "quando": "2026-11-30 11:20:53"}
 {"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "blockrun", "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "ms": 33601, "tentativi": 3, "risparmio_car": 10503, "quando": "2026-11-30 11:21:02"}
 {"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "blockrun", "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "ms": 5397, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 11:21:10"}
+{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "gruppo:code", "rotta": "riserva", "provider": "blockrun", "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "ms": 5457, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 11:24:00"}
