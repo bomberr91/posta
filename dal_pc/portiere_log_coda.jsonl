@@ -1,4 +1,3 @@
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "quota", "codice": 429, "tentativo": 1, "quando": "2026-11-30 11:53:33"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2961, "tentativi": 2, "risparmio_car": 10503, "quando": "2026-11-30 11:53:35"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2733, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 11:53:39"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3339, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 11:53:44"}
@@ -148,3 +147,4 @@
 {"tipo": "igiene", "provider": "blockrun", "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-11-30 18:32:27"}
 {"tipo": "fallita", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-11-30 18:32:27"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 43312, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 18:33:19"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 35684, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 18:33:58"}
