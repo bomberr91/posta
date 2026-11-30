@@ -1,7 +1,3 @@
-{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "motore-mappato", "modello": "auto/best-reasoning", "ms": 8592, "quando": "2026-11-29 21:06:29"}
-{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "motore-mappato", "modello": "auto/best-reasoning", "ms": 7479, "quando": "2026-11-29 21:08:06"}
-{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "motore-mappato", "modello": "auto/best-reasoning", "ms": 10356, "quando": "2026-11-29 21:09:25"}
-{"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "motore-mappato", "modello": "auto/best-reasoning", "ms": 12467, "quando": "2026-11-29 21:12:10"}
 {"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "motore-mappato", "modello": "auto/best-reasoning", "ms": 17936, "quando": "2026-11-29 21:14:29"}
 {"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "motore-mappato", "modello": "auto/best-reasoning", "ms": 13847, "quando": "2026-11-29 21:24:48"}
 {"tipo": "richiesta", "agente": "ses_de3c92ca0ffefAkfCEyTxwG4xb", "politica": "migliore", "rotta": "motore-mappato", "modello": "auto/best-reasoning", "ms": 10162, "quando": "2026-11-29 21:25:57"}
@@ -148,3 +144,7 @@
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 14744, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 14:28:51"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 8122, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 14:29:02"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 33048, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 14:29:36"}
+{"tipo": "igiene", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-11-30 14:30:08"}
+{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 2, "quando": "2026-11-30 14:30:11"}
+{"tipo": "errore-riserva", "provider": "typhoon", "modello": "typhoon-v2.5-30b-a3b-instruct", "errore": "altro", "codice": 422, "tentativo": 3, "quando": "2026-11-30 14:30:17"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "blockrun", "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "ms": 56349, "tentativi": 4, "risparmio_car": 10503, "quando": "2026-11-30 14:30:34"}
