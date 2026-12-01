@@ -1,5 +1,3 @@
-{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 24490, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 12:08:00"}
-{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 4151, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 12:14:19"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 4867, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 12:14:26"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 6640, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 12:14:37"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2983, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-11-30 12:14:43"}
@@ -148,3 +146,5 @@
 {"tipo": "errore-riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "errore": "timeout", "tentativo": 1, "quando": "2026-11-30 19:01:38"}
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 400, "tentativo": 3, "quando": "2026-12-01 14:12:21"}
 {"tipo": "errore-riserva", "provider": "typhoon", "modello": "typhoon-v2.5-30b-a3b-instruct", "errore": "altro", "codice": 422, "tentativo": 4, "quando": "2026-12-01 14:12:24"}
+{"tipo": "errore-riserva", "provider": "blockrun", "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "errore": "breve", "codice": 429, "tentativo": 5, "quando": "2026-12-01 14:12:27"}
+{"tipo": "fallita", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-01 14:12:27"}
