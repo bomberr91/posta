@@ -1,6 +1,3 @@
-{"tipo": "modello-vecchio", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-free", "codice": 400, "nota": "ripiego su free/deepseek-direct", "quando": "2026-12-02 19:52:35"}
-{"tipo": "errore-riserva", "provider": "blazeapi", "modello": "free/deepseek-direct", "errore": "passeggero", "codice": 503, "tentativo": 13, "quando": "2026-12-02 19:52:56"}
-{"tipo": "errore-riserva", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 15, "quando": "2026-12-02 19:53:05"}
 {"tipo": "errore-riserva", "provider": "inferbase", "modello": "deepseek-v3", "errore": "altro", "codice": 422, "tentativo": 16, "quando": "2026-12-02 19:53:07"}
 {"tipo": "modello-vecchio", "provider": "mistral", "modello": "codestral-latest", "codice": 422, "nota": "ripiego su codestral-2508", "quando": "2026-12-02 19:53:09"}
 {"tipo": "modello-vecchio", "provider": "mistral", "modello": "codestral-2508", "codice": 422, "nota": "ripiego su mistral-code-latest", "quando": "2026-12-02 19:53:11"}
@@ -148,3 +145,6 @@
 {"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-02 20:48:49"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3513, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 20:48:52"}
 {"tipo": "igiene", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 20:51:12"}
+{"tipo": "errore-riserva", "provider": "opencode", "modello": "deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 3, "quando": "2026-12-02 20:51:17"}
+{"tipo": "errore-riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 5, "quando": "2026-12-02 20:51:24"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "ms": 46559, "tentativi": 6, "risparmio_car": 10503, "quando": "2026-12-02 20:51:38"}
