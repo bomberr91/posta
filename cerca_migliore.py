@@ -97,7 +97,7 @@ def chiama(url, corpo=None, testate=None, secondi=45):
     t0 = time.time()
     try:
         with urllib.request.urlopen(rq, timeout=secondi) as r:
-            return r.status, r.read(200000).decode("utf-8", "replace"), int((time.time() - t0) * 1000)
+            return r.status, r.read(8 * 1024 * 1024).decode("utf-8", "replace"), int((time.time() - t0) * 1000)
     except urllib.error.HTTPError as e:
         return e.code, e.read(4000).decode("utf-8", "replace"), int((time.time() - t0) * 1000)
     except Exception as e:
@@ -167,7 +167,7 @@ def candidati(ids):
             continue
         visti.add(n)
         out.append((s, n))
-    out.sort(key=lambda x: (-x[0], len(x[1])))
+    out.sort(key=lambda x: -x[0])
     return [n for _, n in out]
 
 
@@ -206,12 +206,21 @@ def sonda(p, quanti=3):
 
     fuori = {"id": pid, "catalogo": ms, "modelli": len(ids), "provati": [], "migliore": None}
     if not ids:
-        fuori["nota"] = "catalogo illeggibile o vuoto (HTTP %s)%s · inizio risposta: %s" % (
-            ms, (" · " + perche) if perche else "", re.sub(r"\s+", " ", mb)[:120])
-        return fuori
+        # alcuni provider non espongono il catalogo (ghmodels risponde vuoto): allora
+        # provo quello che il roster dichiara — il nome principale e i suoi "extra"
+        ripiego = [p["modello"]] + [x.strip() for x in (p.get("extra") or "").split(";") if x.strip()]
+        ids = [x for x in ripiego if x]
+        fuori["nota"] = "catalogo non disponibile (HTTP %s)%s: provo i nomi del roster" % (
+            ms, (" · " + perche) if perche else "")
+        if not ids:
+            fuori["nota"] += " · e il roster non dichiara nessun modello"
+            return fuori
+        fuori["catalogo"] = 0
+        fuori["modelli"] = -len(ids)     # negativo = nomi presi dal roster, non dal catalogo
 
     for nome in candidati(ids)[:quanti]:
-        corpo = {"model": nome,
+        inviato = nome[len("models/"):] if nome.startswith("models/") else nome
+        corpo = {"model": inviato,
                  "messages": [{"role": "user", "content": "Rispondi soltanto con la parola OK"}],
                  "max_tokens": 64}
         cs, cb, cms = chiama(base + "/chat/completions", corpo, testate, 45)
@@ -220,7 +229,7 @@ def sonda(p, quanti=3):
             corpo2 = dict(corpo, max_tokens=600)
             cs, cb, cms = chiama(base + "/chat/completions", corpo2, testate, 60)
             t = testo(cb)
-        voce = {"modello": nome, "codice": cs, "ms": cms,
+        voce = {"modello": nome, "inviato": inviato, "codice": cs, "ms": cms,
                 "testo": re.sub(r"\s+", " ", t)[:30], "errore": "" if cs == 200 else re.sub(r"\s+", " ", cb)[:110]}
         fuori["provati"].append(voce)
         if cs == 200 and t.strip():
