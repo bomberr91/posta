@@ -1,7 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:39"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:39"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:40"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:40"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:41"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:41"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:42"}
@@ -148,3 +144,7 @@
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 3308, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 20:01:12"}
 {"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 20:01:27"}
 {"tipo": "errore-riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash", "errore": "passeggero", "codice": 503, "tentativo": 2, "quando": "2026-12-02 20:01:46"}
+{"tipo": "errore-riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "errore": "passeggero", "codice": 503, "tentativo": 3, "quando": "2026-12-02 20:02:18"}
+{"tipo": "errore-riserva", "provider": "inferbase", "modello": "deepseek-v3", "errore": "quota", "codice": 402, "tentativo": 4, "quando": "2026-12-02 20:02:20"}
+{"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 20:02:27"}
+{"tipo": "igiene", "provider": "sail", "modello": "zai-org/GLM-5.3", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 20:03:10"}
