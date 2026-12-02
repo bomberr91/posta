@@ -58,6 +58,15 @@ echo '```'
 PA=${HOME}/posta
 PROG=/tmp/cura_stato/cura_stato.py
 [ -f "$PROG" ] || PROG="$PA/cura_stato.py"
+# se il programma non c'è, lo ritiro fuori dal suo stesso lanciatore
+if [ ! -f "$PROG" ]; then
+  for SORG in "$PA/fatti/cura_stato.sh" "$PA/da_me/cura_stato.sh"; do
+    [ -f "$SORG" ] || continue
+    mkdir -p /tmp/cura_stato
+    awk '/^PYEOF$/{f=0} f{print} /cat > \/tmp\/cura_stato\/cura_stato.py/{f=1}' "$SORG" > "$PROG"
+    [ -s "$PROG" ] && { echo "    (programma ritirato fuori da $SORG)"; break; }
+  done
+fi
 if [ -f "$PROG" ]; then
   timeout 300 python3 "$PROG" > /tmp/out_cura_stato.txt 2>&1
   RC=$?
