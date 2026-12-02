@@ -78,7 +78,26 @@ for P in visti:
                     cambi.append((i, "cervello/" + vecchio, "cervello/" + nuovo))
         nuove.append(r)
 
+    # dopo la rinomina due gradini possono diventare IDENTICI (code + gratis→code):
+    # sarebbe un gradino bruciato, tanto vale toglierlo dalla catena
+    def senza_doppioni(elenco):
+        fuori, prec = [], None
+        for r in elenco:
+            sp = r.strip().rstrip(",")          # le voci finiscono con la virgola
+            if sp.startswith("{") and sp.endswith("}"):
+                if sp == prec:
+                    continue
+                prec = sp
+            fuori.append(r)
+        return fuori
+
+    nuove_prima = list(nuove)
+    nuove = senza_doppioni(nuove)
+    tolti = len(nuove_prima) - len(nuove)
+
     print("")
+    if tolti:
+        print("- tolgo %d gradino doppione (dopo la rinomina sarebbe identico al precedente: un gradino bruciato)" % tolti)
     if not cambi:
         print("**niente da cambiare**: la catena non nomina i due modelli morti.")
         print("(se la catena e' ancora rotta, i nomi sono scritti in un modo che non ho previsto: guarda le righe qui sopra)")
