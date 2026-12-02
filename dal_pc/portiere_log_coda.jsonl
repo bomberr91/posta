@@ -1,5 +1,3 @@
-{"tipo": "errore-riserva", "provider": "orcarouter", "modello": "orcarouter/free", "errore": "quota", "codice": 402, "tentativo": 4, "quando": "2026-12-02 20:00:45"}
-{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 14916, "tentativi": 5, "risparmio_car": 10503, "quando": "2026-12-02 20:00:47"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 2349, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 20:00:52"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 6548, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 20:01:00"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 3447, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 20:01:05"}
@@ -148,3 +146,5 @@
 {"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 21:01:31"}
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 400, "tentativo": 6, "quando": "2026-12-02 21:01:33"}
 {"tipo": "errore-riserva", "provider": "cloudflare", "modello": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "errore": "altro", "codice": 400, "tentativo": 7, "quando": "2026-12-02 21:01:34"}
+{"tipo": "errore-riserva", "provider": "cohere", "modello": "command-a-reasoning-08-2025", "errore": "timeout", "tentativo": 8, "quando": "2026-12-02 21:02:34"}
+{"tipo": "igiene", "provider": "sealion", "modello": "aisingapore/Qwen-SEA-LION-v4-32B-IT", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 21:03:08"}
