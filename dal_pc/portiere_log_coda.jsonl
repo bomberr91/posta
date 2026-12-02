@@ -1,6 +1,3 @@
-{"tipo": "errore-riserva", "provider": "typhoon", "modello": "typhoon-v2.5-30b-a3b-instruct", "errore": "altro", "codice": 422, "tentativo": 3, "quando": "2026-12-02 13:22:48"}
-{"tipo": "igiene", "provider": "blockrun", "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 13:23:02"}
-{"tipo": "errore-riserva", "provider": "anyapi", "modello": "nvidia/nemotron-3.5-lightning:free", "errore": "quota", "codice": 429, "tentativo": 5, "quando": "2026-12-02 13:23:10"}
 {"tipo": "fallita", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-02 13:23:10"}
 {"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-02 13:23:12"}
 {"tipo": "errore-riserva", "provider": "tokenharbor", "modello": "deepseek-v4-flash:free", "errore": "chiave", "codice": 403, "tentativo": 2, "quando": "2026-12-02 13:23:14"}
@@ -148,3 +145,6 @@
 {"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-02 14:56:03"}
 {"tipo": "igiene", "agente": "cervello-2de5c12e398bc6e0", "rotta": "motore", "nota": "ragionatore senza budget, niente seconda generazione", "quando": "2026-12-02 14:57:29"}
 {"tipo": "richiesta", "agente": "cervello-2de5c12e398bc6e0", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 85814, "quando": "2026-12-02 14:57:29"}
+{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-02 15:25:01"}
+{"tipo": "errore-riserva", "provider": "opencode", "modello": "deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 2, "quando": "2026-12-02 15:25:05"}
+{"tipo": "richiesta", "agente": "cervello-2de5c12e398bc6e0", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 14416, "tentativi": 3, "quando": "2026-12-02 15:25:15"}
