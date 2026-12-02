@@ -1,6 +1,3 @@
-{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 1073, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 20:00:30"}
-{"tipo": "errore-riserva", "provider": "mistral", "modello": "codestral-latest", "errore": "breve", "codice": 429, "tentativo": 2, "quando": "2026-12-02 20:00:38"}
-{"tipo": "modello-vecchio", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-free", "codice": 400, "nota": "ripiego su orcarouter/free", "quando": "2026-12-02 20:00:44"}
 {"tipo": "errore-riserva", "provider": "orcarouter", "modello": "orcarouter/free", "errore": "quota", "codice": 402, "tentativo": 4, "quando": "2026-12-02 20:00:45"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 14916, "tentativi": 5, "risparmio_car": 10503, "quando": "2026-12-02 20:00:47"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 2349, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 20:00:52"}
@@ -148,3 +145,6 @@
 {"tipo": "modello-vecchio", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-free", "codice": 400, "nota": "ripiego su orcarouter/free", "quando": "2026-12-02 21:01:12"}
 {"tipo": "errore-riserva", "provider": "orcarouter", "modello": "orcarouter/free", "errore": "quota", "codice": 402, "tentativo": 3, "quando": "2026-12-02 21:01:14"}
 {"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 21:01:23"}
+{"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 21:01:31"}
+{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 400, "tentativo": 6, "quando": "2026-12-02 21:01:33"}
+{"tipo": "errore-riserva", "provider": "cloudflare", "modello": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "errore": "altro", "codice": 400, "tentativo": 7, "quando": "2026-12-02 21:01:34"}
