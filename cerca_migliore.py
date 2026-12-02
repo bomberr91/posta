@@ -109,6 +109,10 @@ def testo(b):
         d = json.loads(b)
     except Exception:
         return ""
+    if isinstance(d, list):                      # alcuni provider rispondono con una lista
+        d = d[0] if d else {}
+    if not isinstance(d, dict):
+        return ""
     try:
         m = d["choices"][0]["message"]
         return (m.get("content") or "") or (m.get("reasoning_content") or "")
@@ -179,17 +183,31 @@ def sonda(p, quanti=3):
         testate["Authorization"] = "Bearer " + k
 
     ms, mb, _ = chiama(base + "/models", None, testate, 25)
-    ids = []
+    ids, perche = [], ""
     try:
         d = json.loads(mb)
-        m = d.get("data") or d.get("models") or []
-        ids = [x.get("id") or x.get("name") for x in m if isinstance(x, dict)]
-    except Exception:
-        pass
+        if isinstance(d, dict):
+            m = d.get("data") or d.get("models") or d.get("result") or []
+            if isinstance(m, dict):
+                m = m.get("data") or m.get("models") or []
+        elif isinstance(d, list):
+            m = d
+        else:
+            m = []
+        for x in m:
+            if isinstance(x, dict):
+                n = x.get("id") or x.get("name") or x.get("model")
+                if n:
+                    ids.append(str(n))
+            elif isinstance(x, str):
+                ids.append(x)
+    except Exception as e:
+        perche = "%s: %s" % (type(e).__name__, str(e)[:70])
 
     fuori = {"id": pid, "catalogo": ms, "modelli": len(ids), "provati": [], "migliore": None}
     if not ids:
-        fuori["nota"] = "catalogo illeggibile o vuoto (%s) %s" % (ms, mb[:90])
+        fuori["nota"] = "catalogo illeggibile o vuoto (HTTP %s)%s · inizio risposta: %s" % (
+            ms, (" · " + perche) if perche else "", re.sub(r"\s+", " ", mb)[:120])
         return fuori
 
     for nome in candidati(ids)[:quanti]:
@@ -231,7 +249,12 @@ def main():
                 idx[0] += 1
             if i >= len(voci):
                 return
-            risultati[i] = sonda(voci[i], quanti)
+            try:
+                risultati[i] = sonda(voci[i], quanti)
+            except Exception as e:
+                risultati[i] = {"id": voci[i]["id"], "catalogo": 0, "modelli": 0, "provati": [],
+                                "migliore": None,
+                                "nota": "errore interno: %s: %s" % (type(e).__name__, str(e)[:80])}
 
     fili = [threading.Thread(target=operaio) for _ in range(6)]
     [f.start() for f in fili]
@@ -256,8 +279,12 @@ def main():
             continue
         for v in r["provati"]:
             print("  %-15s %-34s %s %sms %s" % (r["id"], v["modello"][:34], v["codice"], v["ms"], v["errore"][:80]))
+    out = "cerca_migliore.json"
+    if "--out" in sys.argv:
+        out = sys.argv[sys.argv.index("--out") + 1]
     json.dump({"quando": time.strftime("%Y-%m-%d %H:%M"), "voci": risultati},
-              open(os.path.join(QUI, "cerca_migliore.json"), "w"), ensure_ascii=False, indent=1)
+              open(os.path.join(QUI, out), "w"), ensure_ascii=False, indent=1)
+    print("\nscritto:", os.path.join(QUI, out))
 
 
 if __name__ == "__main__":
