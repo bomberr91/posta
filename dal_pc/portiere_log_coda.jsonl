@@ -1,12 +1,3 @@
-{"tipo": "errore-riserva", "provider": "simplellm", "modello": "free-Llama-3.1-8B-Instruct", "errore": "pensionato", "codice": 404, "tentativo": 1, "quando": "2026-12-02 11:59:32"}
-{"tipo": "richiesta", "agente": "cervello-fc0bf7f1f835afd5", "politica": "gruppo:code", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 1306, "tentativi": 2, "quando": "2026-12-02 11:59:32"}
-{"tipo": "richiesta", "agente": "cervello-fc0bf7f1f835afd5", "politica": "auto", "rotta": "riserva", "provider": "inferbase", "modello": "deepseek-v4-flash", "ms": 3301, "tentativi": 1, "quando": "2026-12-02 11:59:34"}
-{"tipo": "errore-riserva", "provider": "logfare", "modello": "deepseek-v4.1-flash-1017", "errore": "pensionato", "codice": 404, "tentativo": 1, "quando": "2026-12-02 12:00:00"}
-{"tipo": "errore-riserva", "provider": "plugsky", "modello": "plugsky-micro", "errore": "quota", "codice": 429, "tentativo": 2, "quando": "2026-12-02 12:00:02"}
-{"tipo": "richiesta", "agente": "cervello-fc0bf7f1f835afd5", "politica": "auto", "rotta": "riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "ms": 4556, "tentativi": 3, "quando": "2026-12-02 12:00:02"}
-{"tipo": "errore-riserva", "provider": "electronhub", "modello": "deepseek-v4.1-flash", "errore": "breve", "codice": 402, "tentativo": 2, "quando": "2026-12-02 12:00:04"}
-{"tipo": "errore-riserva", "provider": "electronhub", "modello": "deepseek-v4.1-flash", "errore": "breve", "codice": 402, "tentativo": 2, "quando": "2026-12-02 12:00:04"}
-{"tipo": "errore-riserva", "provider": "llm7", "modello": "deepseek-v4.1-flash", "errore": "chiave", "codice": 401, "tentativo": 3, "quando": "2026-12-02 12:00:04"}
 {"tipo": "errore-riserva", "provider": "inferbase", "modello": "deepseek-v4-pro", "errore": "breve", "codice": 402, "tentativo": 2, "quando": "2026-12-02 12:00:04"}
 {"tipo": "errore-riserva", "provider": "llm7", "modello": "deepseek-v4.1-flash", "errore": "chiave", "codice": 401, "tentativo": 3, "quando": "2026-12-02 12:00:04"}
 {"tipo": "errore-riserva", "provider": "blazeapi", "modello": "deepseek-v4.1-flash", "errore": "quota", "codice": 402, "tentativo": 4, "quando": "2026-12-02 12:00:05"}
@@ -148,3 +139,12 @@
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 37417, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 14:24:47"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 8836, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 14:24:57"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 5609, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 14:25:05"}
+{"tipo": "igiene", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 14:25:54"}
+{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "altro", "codice": 400, "tentativo": 2, "quando": "2026-12-02 14:25:56"}
+{"tipo": "errore-riserva", "provider": "typhoon", "modello": "typhoon-v2.5-30b-a3b-instruct", "errore": "altro", "codice": 422, "tentativo": 3, "quando": "2026-12-02 14:25:58"}
+{"tipo": "igiene", "provider": "blockrun", "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 14:26:20"}
+{"tipo": "fallita", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-02 14:26:20"}
+{"tipo": "errore-riserva", "provider": "pollinations", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-02 14:26:22"}
+{"tipo": "errore-riserva", "provider": "cloudflare", "modello": "eaf31752-a074-441f-8b70-d593255d2811", "errore": "modello", "codice": 400, "tentativo": 2, "quando": "2026-12-02 14:26:24"}
+{"tipo": "igiene", "provider": "ghmodels", "modello": "openai/gpt-4.1", "nota": "200 con testo nudo (non JSON): accettato", "quando": "2026-12-02 14:26:26"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gratis", "rotta": "riserva", "provider": "ghmodels", "modello": "openai/gpt-4.1", "ms": 6560, "tentativi": 3, "risparmio_car": 10503, "quando": "2026-12-02 14:26:26"}
