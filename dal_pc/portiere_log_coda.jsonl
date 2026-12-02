@@ -1,7 +1,3 @@
-{"tipo": "richiesta", "agente": "cervello-2de5c12e398bc6e0", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 320, "tentativi": 1, "quando": "2026-12-02 19:06:10"}
-{"tipo": "richiesta", "agente": "cervello-2de5c12e398bc6e0", "politica": "gruppo:catena", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 303, "tentativi": 1, "quando": "2026-12-02 19:06:11"}
-{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-02 19:51:23"}
-{"tipo": "errore-riserva", "provider": "opencode", "modello": "deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 2, "quando": "2026-12-02 19:51:31"}
 {"tipo": "errore-riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 4, "quando": "2026-12-02 19:51:38"}
 {"tipo": "errore-riserva", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "errore": "altro", "codice": 422, "tentativo": 5, "quando": "2026-12-02 19:51:41"}
 {"tipo": "errore-riserva", "provider": "inferbase", "modello": "deepseek-v4-1-flash-1017", "errore": "altro", "codice": 422, "tentativo": 6, "quando": "2026-12-02 19:51:43"}
@@ -148,3 +144,7 @@
 {"tipo": "errore-riserva", "provider": "cloudflare", "modello": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "errore": "altro", "codice": 400, "tentativo": 10, "quando": "2026-12-02 20:39:14"}
 {"tipo": "igiene", "provider": "sealion", "modello": "aisingapore/Qwen-SEA-LION-v4-32B-IT", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 20:40:04"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 150431, "tentativi": 12, "risparmio_car": 10503, "quando": "2026-12-02 20:40:17"}
+{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-02 20:44:24"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 5524, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 20:44:30"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 9299, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 20:44:40"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3670, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 20:44:47"}
