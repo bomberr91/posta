@@ -218,7 +218,7 @@ def sonda(p, quanti=3):
         fuori["catalogo"] = 0
         fuori["modelli"] = -len(ids)     # negativo = nomi presi dal roster, non dal catalogo
 
-    for nome in candidati(ids)[:quanti]:
+    def prova(nome):
         inviato = nome[len("models/"):] if nome.startswith("models/") else nome
         corpo = {"model": inviato,
                  "messages": [{"role": "user", "content": "Rispondi soltanto con la parola OK"}],
@@ -230,11 +230,30 @@ def sonda(p, quanti=3):
             cs, cb, cms = chiama(base + "/chat/completions", corpo2, testate, 60)
             t = testo(cb)
         voce = {"modello": nome, "inviato": inviato, "codice": cs, "ms": cms,
-                "testo": re.sub(r"\s+", " ", t)[:30], "errore": "" if cs == 200 else re.sub(r"\s+", " ", cb)[:110]}
+                "testo": re.sub(r"\s+", " ", t)[:30],
+                "errore": "" if cs == 200 else re.sub(r"\s+", " ", cb)[:110]}
         fuori["provati"].append(voce)
-        if cs == 200 and t.strip():
-            fuori["migliore"] = voce
+        return voce if (cs == 200 and t.strip()) else None
+
+    for nome in candidati(ids)[:quanti]:
+        vinto = prova(nome)
+        if vinto:
+            fuori["migliore"] = vinto
             break
+
+    # se i migliori sono caduti per soldi o per autorizzazione, riprovo con i "free" del provider:
+    # il catalogo di kilo e routeway ha modelli gratuiti che non sono i piu' blasonati.
+    if fuori["migliore"] is None:
+        codici = set(v["codice"] for v in fuori["provati"])
+        if codici & {401, 402, 403}:
+            liberi = [n for n in ids if "free" in n.lower()]
+            liberi.sort(key=lambda n: -(punteggio(n) or 0))
+            for nome in liberi[:3]:
+                vinto = prova(nome)
+                if vinto:
+                    vinto["nota"] = "scelto perche' e' l'unico gratuito che risponde"
+                    fuori["migliore"] = vinto
+                    break
     return fuori
 
 
