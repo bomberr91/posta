@@ -1,10 +1,3 @@
-{"tipo": "errore-riserva", "provider": "kilo", "modello": "google/gemini-3.1-flash-lite", "errore": "chiave", "codice": 401, "tentativo": 2, "quando": "2026-11-14 01:59:07"}
-{"tipo": "errore-riserva", "provider": "blockrun", "modello": "google/gemini-3.1-flash-lite", "errore": "breve", "codice": 402, "tentativo": 4, "quando": "2026-11-14 01:59:14"}
-{"tipo": "errore-riserva", "provider": "requesty", "modello": "google/gemini-3.1-flash-lite", "errore": "breve", "codice": 402, "tentativo": 5, "quando": "2026-11-14 01:59:15"}
-{"tipo": "fallita", "agente": "vision-reel-test", "politica": "google/gemini-3.1-flash-lite", "rotta": "nessuna", "quando": "2026-11-14 01:59:15"}
-{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-02 18:58:44"}
-{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-02 19:06:00"}
-{"tipo": "sentinella", "nota": "fonti quote aggiornate: FREE-LLM-API-Provider (push 2026-12-01) · awesome-freellm-apis (push 2026-12-01) — ricontrollare portiere_quote.txt", "quando": "2026-12-02 19:06:02"}
 {"tipo": "errore-riserva", "provider": "opencode", "modello": "deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 2, "quando": "2026-12-02 19:06:07"}
 {"tipo": "richiesta", "agente": "cervello-2de5c12e398bc6e0", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 9285, "tentativi": 3, "quando": "2026-12-02 19:06:10"}
 {"tipo": "richiesta", "agente": "cervello-2de5c12e398bc6e0", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 320, "tentativi": 1, "quando": "2026-12-02 19:06:10"}
@@ -148,3 +141,10 @@
 {"tipo": "errore-riserva", "provider": "cloudflare", "modello": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "errore": "altro", "codice": 400, "tentativo": 11, "quando": "2026-12-02 20:32:02"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "cohere", "modello": "command-a-reasoning-08-2025", "ms": 193874, "tentativi": 12, "risparmio_car": 10503, "quando": "2026-12-02 20:32:45"}
 {"tipo": "errore-riserva", "provider": "cohere", "modello": "command-a-reasoning-08-2025", "errore": "altro", "codice": 422, "tentativo": 1, "quando": "2026-12-02 20:37:49"}
+{"tipo": "errore-riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash", "errore": "passeggero", "codice": 503, "tentativo": 2, "quando": "2026-12-02 20:38:44"}
+{"tipo": "errore-riserva", "provider": "mistral", "modello": "codestral-latest", "errore": "breve", "codice": 429, "tentativo": 4, "quando": "2026-12-02 20:38:48"}
+{"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 20:38:57"}
+{"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-02 20:39:05"}
+{"tipo": "errore-riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "errore": "breve", "codice": 429, "tentativo": 8, "quando": "2026-12-02 20:39:11"}
+{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 9, "quando": "2026-12-02 20:39:13"}
+{"tipo": "errore-riserva", "provider": "cloudflare", "modello": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "errore": "altro", "codice": 400, "tentativo": 10, "quando": "2026-12-02 20:39:14"}
