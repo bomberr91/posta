@@ -1,11 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:24"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:25"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:25"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:26"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:28"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:29"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:29"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:30"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:30"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:31"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:31"}
@@ -148,3 +140,11 @@
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "ms": 9802, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 19:55:59"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "ms": 4967, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 19:56:07"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "ms": 10688, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 19:56:20"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "ms": 5015, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 19:57:32"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "ms": 9118, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 19:57:43"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "ms": 8550, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 19:57:53"}
+{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-02 19:57:54"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "ms": 6846, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 19:58:01"}
+{"tipo": "errore-riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "errore": "breve", "codice": 429, "tentativo": 2, "quando": "2026-12-02 19:58:06"}
+{"tipo": "errore-riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "errore": "altro", "codice": 400, "tentativo": 3, "quando": "2026-12-02 19:58:08"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:catena", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 10568, "tentativi": 4, "risparmio_car": 10503, "quando": "2026-12-02 19:58:13"}
