@@ -115,7 +115,12 @@ def testo(b):
         return ""
     try:
         m = d["choices"][0]["message"]
-        return (m.get("content") or "") or (m.get("reasoning_content") or "")
+        # i modelli che ragionano mettono il testo in reasoning / reasoning_content
+        return (m.get("content") or "") or (m.get("reasoning_content") or "") or (m.get("reasoning") or "")
+    except Exception:
+        pass
+    try:
+        return d["choices"][0].get("text") or ""
     except Exception:
         pass
     for k in ("output_text", "text", "response", "content"):
@@ -224,37 +229,64 @@ def sonda(p, quanti=3):
                  "messages": [{"role": "user", "content": "Rispondi soltanto con la parola OK"}],
                  "max_tokens": 64}
         cs, cb, cms = chiama(base + "/chat/completions", corpo, testate, 45)
-        t = testo(cb)
-        if cs == 200 and not t.strip():
-            corpo2 = dict(corpo, max_tokens=600)
+        tc = testo(cb)
+        if cs == 200 and not tc.strip():
+            # modelli che ragionano: serve budget (lezione di portiere_lista.txt)
+            corpo2 = dict(corpo, max_tokens=900)
             cs, cb, cms = chiama(base + "/chat/completions", corpo2, testate, 60)
-            t = testo(cb)
+            tc = testo(cb)
         voce = {"modello": nome, "inviato": inviato, "codice": cs, "ms": cms,
-                "testo": re.sub(r"\s+", " ", t)[:30],
-                "errore": "" if cs == 200 else re.sub(r"\s+", " ", cb)[:110]}
+                "testo": re.sub(r"\s+", " ", tc)[:30],
+                "errore": "" if cs == 200 else re.sub(r"\s+", " ", cb)[:110],
+                # se risponde 200 ma senza testo, qui c'e' cosa torna davvero
+                "corpo": re.sub(r"\s+", " ", cb)[:140] if (cs == 200 and not tc.strip()) else ""}
         fuori["provati"].append(voce)
-        return voce if (cs == 200 and t.strip()) else None
+        return voce if (cs == 200 and tc.strip()) else None
 
-    for nome in candidati(ids)[:quanti]:
-        vinto = prova(nome)
-        if vinto:
-            fuori["migliore"] = vinto
-            break
+    gia_fatti = set()
 
-    # se i migliori sono caduti per soldi o per autorizzazione, riprovo con i "free" del provider:
-    # il catalogo di kilo e routeway ha modelli gratuiti che non sono i piu' blasonati.
-    if fuori["migliore"] is None:
-        codici = set(v["codice"] for v in fuori["provati"])
-        if codici & {401, 402, 403}:
-            liberi = [n for n in ids if "free" in n.lower()]
-            liberi.sort(key=lambda n: -(punteggio(n) or 0))
-            for nome in liberi[:3]:
-                vinto = prova(nome)
-                if vinto:
-                    vinto["nota"] = "scelto perche' e' l'unico gratuito che risponde"
-                    fuori["migliore"] = vinto
-                    break
+    def tenta(lista, massimo):
+        n = 0
+        for nome in lista:
+            if nome in gia_fatti:
+                continue
+            if n >= massimo:
+                break
+            gia_fatti.add(nome)
+            n += 1
+            vinto = prova(nome)
+            if vinto:
+                fuori["migliore"] = vinto
+                return True
+        return False
+
+    # 1° giro: i migliori per qualità presunta
+    if tenta(candidati(ids), quanti):
+        return fuori
+
+    codici = set(v["codice"] for v in fuori["provati"])
+
+    # 2° giro: se è caduto per soldi o autorizzazione, i GRATUITI dello stesso provider
+    if codici & {401, 402, 403}:
+        liberi = [n for n in ids if "free" in n.lower()]
+        liberi.sort(key=lambda n: -(punteggio(n) or 0))
+        if tenta(liberi, 3):
+            fuori["migliore"]["nota"] = "scelto perché è il gratuito che risponde"
+            return fuori
+
+    # 3° giro: quello che il ROSTER dichiara (spesso è il compromesso giusto:
+    # electronhub, kilo e ghmodels rispondono proprio con quello) e i modelli leggeri
+    dichiarati = [p["modello"]] + [x.strip() for x in (p.get("extra") or "").split(";") if x.strip()]
+    if tenta(dichiarati, 2):
+        fuori["migliore"]["nota"] = "scelto perché è il modello che il roster dichiara"
+        return fuori
+    leggeri = sorted(ids, key=lambda n: (punteggio(n) or 0))
+    if tenta(leggeri, 2):
+        fuori["migliore"]["nota"] = "scelto perché è il modello più leggero che risponde"
     return fuori
+
+
+def main():    return fuori
 
 
 def main():
