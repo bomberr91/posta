@@ -1,13 +1,3 @@
-{"tipo": "richiesta", "agente": "prova-compressione", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 58167, "quando": "2026-11-13 23:54:58"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 18012, "quando": "2026-11-14 00:01:15"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 18979, "quando": "2026-11-14 00:01:16"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 36875, "quando": "2026-11-14 00:01:54"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 107037, "tentativi": 1, "quando": "2026-11-14 00:01:59"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 41838, "quando": "2026-11-14 00:02:37"}
-{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "timeout", "tentativo": 1, "quando": "2026-11-14 00:02:47"}
-{"tipo": "errore-riserva", "provider": "cloudflare", "modello": "eaf31752-a074-441f-8b70-d593255d2811", "errore": "altro", "codice": 400, "tentativo": 2, "quando": "2026-11-14 00:02:47"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "simplellm", "modello": "free-Llama-3.1-8B-Instruct", "ms": 151552, "tentativi": 3, "quando": "2026-11-14 00:02:48"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 12378, "quando": "2026-11-14 00:02:51"}
 {"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 9474, "quando": "2026-11-14 00:03:02"}
 {"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8410, "quando": "2026-11-14 00:03:11"}
 {"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13813, "quando": "2026-11-14 00:03:26"}
@@ -148,3 +138,13 @@
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 15720, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 14:12:29"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 5787, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 14:12:37"}
 {"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 6503, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 14:12:45"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 19217, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 14:13:07"}
+{"tipo": "errore-riserva", "provider": "pollinations", "modello": "openai-fast", "errore": "passeggero", "codice": 503, "tentativo": 1, "quando": "2026-12-02 14:13:09"}
+{"tipo": "igiene", "provider": "ghmodels", "modello": "openai/gpt-4.1", "nota": "200 con testo nudo (non JSON): accettato", "quando": "2026-12-02 14:13:10"}
+{"tipo": "richiesta", "agente": "cervello-fc0bf7f1f835afd5", "politica": "gruppo:code", "rotta": "riserva", "provider": "ghmodels", "modello": "openai/gpt-4.1", "ms": 1783, "tentativi": 2, "quando": "2026-12-02 14:13:10"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 10982, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 14:13:22"}
+{"tipo": "igiene", "provider": "ghmodels", "modello": "openai/gpt-4.1", "nota": "200 con testo nudo (non JSON): accettato", "quando": "2026-12-02 14:13:24"}
+{"tipo": "richiesta", "agente": "cervello-fc0bf7f1f835afd5", "politica": "gratis", "rotta": "riserva", "provider": "ghmodels", "modello": "openai/gpt-4.1", "ms": 736, "tentativi": 1, "quando": "2026-12-02 14:13:24"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gruppo:code", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 11525, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-02 14:13:37"}
+{"tipo": "igiene", "provider": "ghmodels", "modello": "openai/gpt-4.1", "nota": "200 con testo nudo (non JSON): accettato", "quando": "2026-12-02 14:13:42"}
+{"tipo": "richiesta", "agente": "cervello-fc0bf7f1f835afd5", "politica": "auto", "rotta": "riserva", "provider": "ghmodels", "modello": "openai/gpt-4.1", "ms": 4948, "tentativi": 1, "quando": "2026-12-02 14:13:42"}
