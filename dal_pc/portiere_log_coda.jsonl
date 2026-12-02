@@ -1,5 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:41"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:42"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:42"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:43"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:44"}
@@ -148,3 +146,5 @@
 {"tipo": "errore-riserva", "provider": "routeway", "modello": "gemma-4-26b-a4b-it-chimerax:free", "errore": "contesto", "codice": 400, "tentativo": 5, "quando": "2026-12-02 13:23:58"}
 {"tipo": "fallita", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "gratis", "rotta": "riserva", "quando": "2026-12-02 13:23:58"}
 {"tipo": "errore-riserva", "provider": "inferbase", "modello": "deepseek-v4-flash", "errore": "altro", "codice": 422, "tentativo": 1, "quando": "2026-12-02 13:25:02"}
+{"tipo": "richiesta", "agente": "ses_dd3e96270ffeZRGS3W7jAh03tD", "politica": "auto", "rotta": "riserva", "provider": "electronhub", "modello": "deepseek-v4-flash", "ms": 23125, "tentativi": 2, "risparmio_car": 10503, "quando": "2026-12-02 13:25:23"}
+{"tipo": "errore-riserva", "provider": "simplellm", "modello": "deepseek-v4-flash", "errore": "breve", "codice": 402, "tentativo": 2, "quando": "2026-12-02 13:25:35"}
