@@ -1,5 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:11"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:11"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:12"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:13"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:13"}
@@ -148,3 +146,5 @@
 {"tipo": "fallita", "agente": "ses_dc492c26affeBdy6dJTenChu44", "politica": "gruppo:deepseek", "rotta": "riserva", "quando": "2026-12-03 11:22:26"}
 {"tipo": "fallita", "agente": "ses_dc492c26affeBdy6dJTenChu44", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-03 11:22:27"}
 {"tipo": "errore-riserva", "provider": "openrouter", "modello": "qwen/qwen3.8-max-0902", "errore": "quota", "codice": 402, "tentativo": 1, "quando": "2026-12-03 11:22:30"}
+{"tipo": "errore-riserva", "provider": "dreamprompting", "modello": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free", "errore": "breve", "codice": 429, "tentativo": 3, "quando": "2026-12-03 11:22:33"}
+{"tipo": "richiesta", "agente": "ses_dc492c26affeBdy6dJTenChu44", "politica": "gruppo:extra", "rotta": "riserva", "provider": "electronhub", "modello": "gpt-4o", "ms": 14565, "tentativi": 4, "risparmio_car": 10503, "quando": "2026-12-03 11:22:43"}
