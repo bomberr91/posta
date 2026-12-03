@@ -1,9 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:09"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:09"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:10"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:11"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:11"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:12"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:13"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:13"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:14"}
@@ -148,3 +142,9 @@
 {"tipo": "errore-riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 2, "quando": "2026-12-03 12:49:24"}
 {"tipo": "richiesta", "agente": "ses_dc443328dffePE7QjjtYaoPzPZ", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "ms": 12181, "tentativi": 3, "risparmio_car": 10503, "quando": "2026-12-03 12:49:31"}
 {"tipo": "richiesta", "agente": "ses_dc443328dffePE7QjjtYaoPzPZ", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "ms": 15290, "tentativi": 3, "quando": "2026-12-03 12:49:34"}
+{"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "19 messaggi compattati · 39182 token su 27852 · scheda si", "quando": "2026-12-03 13:04:35"}
+{"tipo": "errore-riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "errore": "altro", "codice": 400, "tentativo": 1, "quando": "2026-12-03 13:04:37"}
+{"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "19 messaggi compattati · 39182 token su 27852 · scheda si", "quando": "2026-12-03 13:04:37"}
+{"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "19 messaggi compattati · 39182 token su 27852 · scheda si", "quando": "2026-12-03 13:04:37"}
+{"tipo": "memoria", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "nota": "25 messaggi compattati · 36661 token su 20708 · scheda si", "quando": "2026-12-03 13:04:37"}
+{"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "ms": 31510, "tentativi": 2, "risparmio_car": 10503, "quando": "2026-12-03 13:05:07"}
