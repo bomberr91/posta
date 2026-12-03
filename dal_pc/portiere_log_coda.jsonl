@@ -1,4 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:21"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:22"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:22"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:23"}
@@ -148,3 +147,4 @@
 {"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "ms": 23600, "tentativi": 1, "risparmio_car": 10503, "quando": "2026-12-03 13:07:30"}
 {"tipo": "errore-riserva", "provider": "mistral", "modello": "codestral-latest", "errore": "altro", "codice": 422, "tentativo": 1, "quando": "2026-12-03 13:07:39"}
 {"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "25 messaggi compattati · 38691 token su 27852 · scheda si", "quando": "2026-12-03 13:07:39"}
+{"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 18440, "tentativi": 2, "risparmio_car": 10503, "quando": "2026-12-03 13:07:51"}
