@@ -1,8 +1,3 @@
-{"tipo": "richiesta", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 7633, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 13:56:00"}
-{"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "689 messaggi compattati · 3160 token su 2000 · scheda si", "quando": "2026-12-04 13:56:36"}
-{"tipo": "richiesta", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 12414, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 13:56:46"}
-{"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "693 messaggi compattati · 3110 token su 2000 · scheda si", "quando": "2026-12-04 13:57:51"}
-{"tipo": "richiesta", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 8123, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 13:57:56"}
 {"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "701 messaggi compattati · 2866 token su 2000 · scheda si", "quando": "2026-12-04 13:58:04"}
 {"tipo": "richiesta", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 7189, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 13:58:09"}
 {"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "704 messaggi compattati · 2857 token su 2000 · scheda si", "quando": "2026-12-04 13:58:16"}
@@ -148,3 +143,8 @@
 {"tipo": "tetto-agente", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "rotta": "fermato", "quando": "2026-12-04 14:21:14"}
 {"tipo": "tetto-agente", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "rotta": "fermato", "quando": "2026-12-04 14:21:24"}
 {"tipo": "tetto-agente", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "rotta": "fermato", "quando": "2026-12-04 14:21:35"}
+{"tipo": "tetto-agente", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "rotta": "fermato", "quando": "2026-12-04 14:21:47"}
+{"tipo": "tetto-agente", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "rotta": "fermato", "quando": "2026-12-04 14:22:00"}
+{"tipo": "tetto-agente", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "rotta": "fermato", "quando": "2026-12-04 14:22:09"}
+{"tipo": "tetto-agente", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "rotta": "fermato", "quando": "2026-12-04 14:22:21"}
+{"tipo": "tetto-agente", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "rotta": "fermato", "quando": "2026-12-04 14:22:33"}
