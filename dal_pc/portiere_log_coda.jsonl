@@ -1,5 +1,3 @@
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 24758, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:24:04"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "606 messaggi compattati · 21486 token su 21492 · scheda si", "quando": "2026-12-04 15:24:08"}
 {"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 4230, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:24:10"}
 {"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "616 messaggi compattati · 21317 token su 21492 · scheda si", "quando": "2026-12-04 15:24:14"}
 {"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 31268, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:24:44"}
@@ -148,3 +146,5 @@
 {"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-04 17:13:12"}
 {"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "877 messaggi compattati · 12620 token su 12662 · scheda si", "quando": "2026-12-04 17:13:13"}
 {"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 49770, "tentativi": 2, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:13:18"}
+{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "887 messaggi compattati · 12600 token su 12662 · scheda si", "quando": "2026-12-04 17:18:14"}
+{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 8334, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:18:21"}
