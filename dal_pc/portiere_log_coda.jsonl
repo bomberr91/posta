@@ -1,6 +1,3 @@
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 16560, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 14:59:15"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "456 messaggi compattati · 21189 token su 21492 · scheda si", "quando": "2026-12-04 14:59:17"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 23685, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 14:59:40"}
 {"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "464 messaggi compattati · 21222 token su 21492 · scheda si", "quando": "2026-12-04 14:59:42"}
 {"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 31463, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:00:13"}
 {"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "466 messaggi compattati · 21287 token su 21492 · scheda si", "quando": "2026-12-04 15:00:15"}
@@ -148,3 +145,6 @@
 {"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "1 messaggi compattati · 11872 token su 12662 · scheda si", "quando": "2026-12-04 15:30:49"}
 {"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "711 messaggi compattati · 21371 token su 21492 · scheda si", "quando": "2026-12-04 15:30:51"}
 {"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 5270, "tentativi": 1, "max_out": 8000, "quando": "2026-12-04 15:30:54"}
+{"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-04 15:31:38"}
+{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "739 messaggi compattati · 12599 token su 12662 · scheda si", "quando": "2026-12-04 15:31:38"}
+{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 52862, "tentativi": 2, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:31:42"}
