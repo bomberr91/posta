@@ -1,5 +1,3 @@
-{"tipo": "richiesta", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 5694, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 13:46:46"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "552 messaggi compattati · 21230 token su 21492 · scheda si", "quando": "2026-12-04 13:46:53"}
 {"tipo": "richiesta", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 5292, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 13:46:56"}
 {"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "552 messaggi compattati · 21327 token su 21492 · scheda si", "quando": "2026-12-04 13:47:02"}
 {"tipo": "richiesta", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 3975, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 13:47:03"}
@@ -148,3 +146,5 @@
 {"tipo": "richiesta", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "politica": "gruppo:code", "rotta": "riserva", "provider": "cloudflare", "modello": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "ms": 22375, "tentativi": 5, "max_out": 8000, "quando": "2026-12-04 14:02:13"}
 {"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "732 messaggi compattati · 3222 token su 2000 · scheda si", "quando": "2026-12-04 14:02:14"}
 {"tipo": "richiesta", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "ms": 3639, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 14:02:16"}
+{"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "732 messaggi compattati · 3458 token su 2000 · scheda si", "quando": "2026-12-04 14:03:49"}
+{"tipo": "richiesta", "agente": "ses_dc48f9bdaffeUaF1eQnCaLh8Ar", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "ms": 5595, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 14:03:50"}
