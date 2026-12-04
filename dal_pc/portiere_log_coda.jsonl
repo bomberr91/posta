@@ -1,4 +1,3 @@
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "616 messaggi compattati · 21317 token su 21492 · scheda si", "quando": "2026-12-04 15:24:14"}
 {"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 31268, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:24:44"}
 {"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "620 messaggi compattati · 21222 token su 21492 · scheda si", "quando": "2026-12-04 15:24:47"}
 {"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 21597, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:25:08"}
@@ -148,3 +147,4 @@
 {"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "887 messaggi compattati · 12600 token su 12662 · scheda si", "quando": "2026-12-04 17:18:14"}
 {"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 8334, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:18:21"}
 {"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "896 messaggi compattati · 12387 token su 12662 · scheda si", "quando": "2026-12-04 17:36:59"}
+{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 12288, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:37:07"}
