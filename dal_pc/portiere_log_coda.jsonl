@@ -1,30 +1,3 @@
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 36875, "quando": "2026-11-14 00:01:54"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 107037, "tentativi": 1, "quando": "2026-11-14 00:01:59"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 41838, "quando": "2026-11-14 00:02:37"}
-{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "timeout", "tentativo": 1, "quando": "2026-11-14 00:02:47"}
-{"tipo": "errore-riserva", "provider": "cloudflare", "modello": "eaf31752-a074-441f-8b70-d593255d2811", "errore": "altro", "codice": 400, "tentativo": 2, "quando": "2026-11-14 00:02:47"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "simplellm", "modello": "free-Llama-3.1-8B-Instruct", "ms": 151552, "tentativi": 3, "quando": "2026-11-14 00:02:48"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 12378, "quando": "2026-11-14 00:02:51"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 9474, "quando": "2026-11-14 00:03:02"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8410, "quando": "2026-11-14 00:03:11"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13813, "quando": "2026-11-14 00:03:26"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8051, "quando": "2026-11-14 00:03:36"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8317, "quando": "2026-11-14 00:03:45"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 49131, "quando": "2026-11-14 00:04:35"}
-{"tipo": "errore-riserva", "provider": "dreamprompting", "modello": "google/gemini-3.1-flash-lite", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-11-14 01:59:06"}
-{"tipo": "errore-riserva", "provider": "kilo", "modello": "google/gemini-3.1-flash-lite", "errore": "chiave", "codice": 401, "tentativo": 2, "quando": "2026-11-14 01:59:07"}
-{"tipo": "errore-riserva", "provider": "blockrun", "modello": "google/gemini-3.1-flash-lite", "errore": "breve", "codice": 402, "tentativo": 4, "quando": "2026-11-14 01:59:14"}
-{"tipo": "errore-riserva", "provider": "requesty", "modello": "google/gemini-3.1-flash-lite", "errore": "breve", "codice": 402, "tentativo": 5, "quando": "2026-11-14 01:59:15"}
-{"tipo": "fallita", "agente": "vision-reel-test", "politica": "google/gemini-3.1-flash-lite", "rotta": "nessuna", "quando": "2026-11-14 01:59:15"}
-{"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "36 messaggi compattati · 21186 token su 27852 · scheda si", "quando": "2026-12-03 12:43:41"}
-{"tipo": "sentinella", "nota": "fonti quote aggiornate: FREE-LLM-API-Provider (push 2026-12-01) · awesome-freellm-apis (push 2026-12-03) — ricontrollare portiere_quote.txt", "quando": "2026-12-03 12:43:43"}
-{"tipo": "errore-riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 2, "quando": "2026-12-03 12:43:49"}
-{"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "36 messaggi compattati · 21186 token su 27852 · scheda si", "quando": "2026-12-03 12:43:49"}
-{"tipo": "errore-riserva", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "errore": "quota", "codice": 402, "tentativo": 3, "quando": "2026-12-03 12:43:51"}
-{"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "36 messaggi compattati · 21186 token su 27852 · scheda si", "quando": "2026-12-03 12:43:51"}
-{"tipo": "memoria", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "nota": "36 messaggi compattati · 21186 token su 27852 · scheda si", "quando": "2026-12-03 12:43:51"}
-{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "ms": 21772, "tentativi": 4, "quando": "2026-12-03 12:44:03"}
-{"tipo": "errore-riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 2, "quando": "2026-12-03 12:49:23"}
 {"tipo": "errore-riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 2, "quando": "2026-12-03 12:49:24"}
 {"tipo": "richiesta", "agente": "ses_dc443328dffePE7QjjtYaoPzPZ", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "ms": 12181, "tentativi": 3, "risparmio_car": 10503, "quando": "2026-12-03 12:49:31"}
 {"tipo": "richiesta", "agente": "ses_dc443328dffePE7QjjtYaoPzPZ", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "ms": 15290, "tentativi": 3, "quando": "2026-12-03 12:49:34"}
@@ -148,3 +121,30 @@
 {"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "59 messaggi compattati · 2211 token su 2000 · scheda si", "quando": "2026-12-04 11:25:13"}
 {"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "ms": 1166, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 11:25:14"}
 {"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "60 messaggi compattati · 1999 token su 2000 · scheda si", "quando": "2026-12-04 11:27:16"}
+{"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "ms": 3830, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 11:27:20"}
+{"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "62 messaggi compattati · 2057 token su 2000 · scheda si", "quando": "2026-12-04 11:27:22"}
+{"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "ms": 2206, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 11:27:24"}
+{"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "67 messaggi compattati · 1967 token su 2000 · scheda si", "quando": "2026-12-04 11:27:26"}
+{"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "ms": 1497, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 11:27:27"}
+{"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "67 messaggi compattati · 2011 token su 2000 · scheda si", "quando": "2026-12-04 11:27:30"}
+{"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "67 messaggi compattati · 2011 token su 2000 · scheda si", "quando": "2026-12-04 11:27:30"}
+{"tipo": "errore-riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "errore": "altro", "codice": 400, "tentativo": 1, "quando": "2026-12-04 11:27:32"}
+{"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "67 messaggi compattati · 2011 token su 2000 · scheda si", "quando": "2026-12-04 11:27:32"}
+{"tipo": "memoria", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "nota": "56 messaggi compattati · 9213 token su 21492 · scheda si", "quando": "2026-12-04 11:27:32"}
+{"tipo": "errore-riserva", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "errore": "passeggero", "codice": 503, "tentativo": 2, "quando": "2026-12-04 11:27:33"}
+{"tipo": "memoria", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "nota": "56 messaggi compattati · 9213 token su 21492 · scheda si", "quando": "2026-12-04 11:27:33"}
+{"tipo": "memoria", "provider": "blazeapi", "modello": "free/deepseek-v4.1-flash-1017", "nota": "56 messaggi compattati · 9213 token su 21492 · scheda si", "quando": "2026-12-04 11:27:33"}
+{"tipo": "memoria", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-free", "nota": "56 messaggi compattati · 9213 token su 21492 · scheda si", "quando": "2026-12-04 11:27:33"}
+{"tipo": "errore-riserva", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-free", "errore": "breve", "codice": 429, "tentativo": 4, "quando": "2026-12-04 11:27:38"}
+{"tipo": "memoria", "provider": "inferbase", "modello": "deepseek-v4-1-flash", "nota": "67 messaggi compattati · 2011 token su 2000 · scheda si", "quando": "2026-12-04 11:27:38"}
+{"tipo": "fallita", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:deepseek", "rotta": "riserva", "quando": "2026-12-04 11:27:38"}
+{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "67 messaggi compattati · 2011 token su 2000 · scheda si", "quando": "2026-12-04 11:27:38"}
+{"tipo": "errore-riserva", "provider": "mistral", "modello": "codestral-latest", "errore": "altro", "codice": 422, "tentativo": 1, "quando": "2026-12-04 11:27:40"}
+{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "56 messaggi compattati · 9208 token su 21492 · scheda si", "quando": "2026-12-04 11:27:40"}
+{"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 4733, "tentativi": 2, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 11:27:43"}
+{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "56 messaggi compattati · 9891 token su 21492 · scheda si", "quando": "2026-12-04 11:27:44"}
+{"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 2295, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 11:27:46"}
+{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "68 messaggi compattati · 8739 token su 21492 · scheda si", "quando": "2026-12-04 11:28:07"}
+{"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 3620, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 11:28:10"}
+{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "70 messaggi compattati · 9086 token su 21492 · scheda si", "quando": "2026-12-04 11:28:16"}
+{"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 2741, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 11:28:18"}
