@@ -1,5 +1,3 @@
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "204 messaggi compattati · 12264 token su 21492 · scheda si", "quando": "2026-12-04 11:46:08"}
-{"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 2536, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 11:46:10"}
 {"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "212 messaggi compattati · 11937 token su 21492 · scheda si", "quando": "2026-12-04 11:46:15"}
 {"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 2555, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 11:46:17"}
 {"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "212 messaggi compattati · 12133 token su 21492 · scheda si", "quando": "2026-12-04 11:46:20"}
@@ -148,3 +146,5 @@
 {"tipo": "memoria", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "nota": "402 messaggi compattati · 10535 token su 21492 · scheda si", "quando": "2026-12-04 13:07:14"}
 {"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:code", "rotta": "riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "ms": 9971, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 13:07:22"}
 {"tipo": "memoria", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "nota": "403 messaggi compattati · 10170 token su 21492 · scheda si", "quando": "2026-12-04 13:07:51"}
+{"tipo": "richiesta", "agente": "ses_dc4b6e035ffeevM012NJ8QM5OP", "politica": "gruppo:code", "rotta": "riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "ms": 44488, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 13:08:33"}
+{"tipo": "memoria", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "nota": "407 messaggi compattati · 10300 token su 21492 · scheda si", "quando": "2026-12-04 13:08:41"}
