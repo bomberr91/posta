@@ -1,150 +1,150 @@
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 11872, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:25:28"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "633 messaggi compattati · 21483 token su 21492 · scheda si", "quando": "2026-12-04 15:25:33"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 36030, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:26:07"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "638 messaggi compattati · 21386 token su 21492 · scheda si", "quando": "2026-12-04 15:26:10"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 17660, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:26:26"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "637 messaggi compattati · 21474 token su 21492 · scheda si", "quando": "2026-12-04 15:26:30"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 22727, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:26:51"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "644 messaggi compattati · 21375 token su 21492 · scheda si", "quando": "2026-12-04 15:26:58"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 34043, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:27:30"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "670 messaggi compattati · 20796 token su 21492 · scheda si", "quando": "2026-12-04 15:27:34"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 19378, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:27:52"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "671 messaggi compattati · 20774 token su 21492 · scheda si", "quando": "2026-12-04 15:27:56"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 25222, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:28:20"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "669 messaggi compattati · 21425 token su 21492 · scheda si", "quando": "2026-12-04 15:28:24"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 22811, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:28:45"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "672 messaggi compattati · 20815 token su 21492 · scheda si", "quando": "2026-12-04 15:28:50"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 4519, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:28:53"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "672 messaggi compattati · 20890 token su 21492 · scheda si", "quando": "2026-12-04 15:28:57"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 19428, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:29:14"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "672 messaggi compattati · 20897 token su 21492 · scheda si", "quando": "2026-12-04 15:29:17"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 3247, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:29:19"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "691 messaggi compattati · 21292 token su 21492 · scheda si", "quando": "2026-12-04 15:29:23"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 20145, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:29:42"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "696 messaggi compattati · 21428 token su 21492 · scheda si", "quando": "2026-12-04 15:29:45"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 14791, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:29:59"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "728 messaggi compattati · 16314 token su 21492 · scheda si", "quando": "2026-12-04 15:30:05"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 15616, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:30:17"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "731 messaggi compattati · 16833 token su 21492 · scheda si", "quando": "2026-12-04 15:30:21"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 4808, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:30:24"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "702 messaggi compattati · 21257 token su 21492 · scheda si", "quando": "2026-12-04 15:30:29"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 19259, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:30:46"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "1 messaggi compattati · 11872 token su 12662 · scheda si", "quando": "2026-12-04 15:30:49"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "711 messaggi compattati · 21371 token su 21492 · scheda si", "quando": "2026-12-04 15:30:51"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 5270, "tentativi": 1, "max_out": 8000, "quando": "2026-12-04 15:30:54"}
-{"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-04 15:31:38"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "739 messaggi compattati · 12599 token su 12662 · scheda si", "quando": "2026-12-04 15:31:38"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 52862, "tentativi": 2, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:31:42"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "732 messaggi compattati · 12191 token su 12662 · scheda si", "quando": "2026-12-04 15:33:35"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 10438, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:33:44"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "732 messaggi compattati · 12494 token su 12662 · scheda si", "quando": "2026-12-04 15:33:49"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 2973, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 15:33:51"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "732 messaggi compattati · 12508 token su 12662 · scheda si", "quando": "2026-12-04 16:30:13"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 8693, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:30:20"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "732 messaggi compattati · 12510 token su 12662 · scheda si", "quando": "2026-12-04 16:30:25"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 10361, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:30:34"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "732 messaggi compattati · 12563 token su 12662 · scheda si", "quando": "2026-12-04 16:32:29"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 18177, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:32:45"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "732 messaggi compattati · 12608 token su 12662 · scheda si", "quando": "2026-12-04 16:32:51"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 8713, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:32:58"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "741 messaggi compattati · 12525 token su 12662 · scheda si", "quando": "2026-12-04 16:35:19"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 7633, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:35:25"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "747 messaggi compattati · 12354 token su 12662 · scheda si", "quando": "2026-12-04 16:35:31"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 7488, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:35:37"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "748 messaggi compattati · 12460 token su 12662 · scheda si", "quando": "2026-12-04 16:58:27"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 4993, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:58:30"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "758 messaggi compattati · 12211 token su 12662 · scheda si", "quando": "2026-12-04 16:58:35"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 11279, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:58:43"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "758 messaggi compattati · 12261 token su 12662 · scheda si", "quando": "2026-12-04 16:58:49"}
-{"tipo": "errore-riserva", "provider": "mistral", "modello": "codestral-latest", "errore": "breve", "codice": 429, "tentativo": 2, "quando": "2026-12-04 16:58:57"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "732 messaggi compattati · 21204 token su 21492 · scheda si", "quando": "2026-12-04 16:58:58"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 23429, "tentativi": 3, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:59:11"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "746 messaggi compattati · 21295 token su 21492 · scheda si", "quando": "2026-12-04 16:59:15"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 6964, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:59:20"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "747 messaggi compattati · 21330 token su 21492 · scheda si", "quando": "2026-12-04 16:59:24"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 4483, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:59:26"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "754 messaggi compattati · 21491 token su 21492 · scheda si", "quando": "2026-12-04 16:59:30"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 13304, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:59:42"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "757 messaggi compattati · 21075 token su 21492 · scheda si", "quando": "2026-12-04 16:59:47"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 5795, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 16:59:52"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "757 messaggi compattati · 21115 token su 21492 · scheda si", "quando": "2026-12-04 16:59:58"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 5706, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:00:01"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "767 messaggi compattati · 20342 token su 21492 · scheda si", "quando": "2026-12-04 17:00:06"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 9330, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:00:13"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "766 messaggi compattati · 20431 token su 21492 · scheda si", "quando": "2026-12-04 17:00:19"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 12955, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:00:31"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "767 messaggi compattati · 20368 token su 21492 · scheda si", "quando": "2026-12-04 17:00:36"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 10607, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:00:45"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "767 messaggi compattati · 20398 token su 21492 · scheda si", "quando": "2026-12-04 17:00:48"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 3541, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:00:50"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "775 messaggi compattati · 21468 token su 21492 · scheda si", "quando": "2026-12-04 17:01:25"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 7115, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:01:30"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "780 messaggi compattati · 21358 token su 21492 · scheda si", "quando": "2026-12-04 17:01:35"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 5163, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:01:38"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "792 messaggi compattati · 20391 token su 21492 · scheda si", "quando": "2026-12-04 17:01:45"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 30586, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:02:12"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "791 messaggi compattati · 20932 token su 21492 · scheda si", "quando": "2026-12-04 17:02:20"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 10434, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:02:28"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "792 messaggi compattati · 21307 token su 21492 · scheda si", "quando": "2026-12-04 17:02:33"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 3693, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:02:35"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "792 messaggi compattati · 21464 token su 21492 · scheda si", "quando": "2026-12-04 17:02:39"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 3475, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:02:41"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "793 messaggi compattati · 21477 token su 21492 · scheda si", "quando": "2026-12-04 17:02:46"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 3977, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:02:48"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "793 messaggi compattati · 21489 token su 21492 · scheda si", "quando": "2026-12-04 17:02:52"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 3942, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:02:54"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "794 messaggi compattati · 21216 token su 21492 · scheda si", "quando": "2026-12-04 17:02:59"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 3710, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:03:00"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "794 messaggi compattati · 21241 token su 21492 · scheda si", "quando": "2026-12-04 17:03:05"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 7820, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:03:11"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "796 messaggi compattati · 21236 token su 21492 · scheda si", "quando": "2026-12-04 17:03:15"}
-{"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-04 17:03:57"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "824 messaggi compattati · 12407 token su 12662 · scheda si", "quando": "2026-12-04 17:03:59"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 84551, "tentativi": 2, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:04:38"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "828 messaggi compattati · 12506 token su 12662 · scheda si", "quando": "2026-12-04 17:04:42"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 50899, "tentativi": 2, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:05:31"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "831 messaggi compattati · 12377 token su 12662 · scheda si", "quando": "2026-12-04 17:05:36"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 3270, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:05:37"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "831 messaggi compattati · 12392 token su 12662 · scheda si", "quando": "2026-12-04 17:05:40"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 5120, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:05:44"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "849 messaggi compattati · 12551 token su 12662 · scheda si", "quando": "2026-12-04 17:05:47"}
-{"tipo": "errore-riserva", "provider": "mistral", "modello": "codestral-latest", "errore": "breve", "codice": 429, "tentativo": 2, "quando": "2026-12-04 17:05:52"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "820 messaggi compattati · 20758 token su 21492 · scheda si", "quando": "2026-12-04 17:05:52"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 18277, "tentativi": 3, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:06:04"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "820 messaggi compattati · 21085 token su 21492 · scheda si", "quando": "2026-12-04 17:06:08"}
-{"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-04 17:06:50"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "851 messaggi compattati · 12315 token su 12662 · scheda si", "quando": "2026-12-04 17:06:51"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "820 messaggi compattati · 21085 token su 21492 · scheda si", "quando": "2026-12-04 17:06:52"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 73527, "tentativi": 2, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:07:20"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "820 messaggi compattati · 21099 token su 21492 · scheda si", "quando": "2026-12-04 17:07:27"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 14615, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:07:39"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "820 messaggi compattati · 21185 token su 21492 · scheda si", "quando": "2026-12-04 17:07:45"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 5774, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:07:49"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "820 messaggi compattati · 21218 token su 21492 · scheda si", "quando": "2026-12-04 17:07:54"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 5370, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:07:58"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "821 messaggi compattati · 21185 token su 21492 · scheda si", "quando": "2026-12-04 17:08:50"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 8939, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:08:56"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "821 messaggi compattati · 21253 token su 21492 · scheda si", "quando": "2026-12-04 17:09:01"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 8355, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:09:08"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "821 messaggi compattati · 21266 token su 21492 · scheda si", "quando": "2026-12-04 17:09:18"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 4893, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:09:20"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "821 messaggi compattati · 21314 token su 21492 · scheda si", "quando": "2026-12-04 17:09:25"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 7098, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:09:30"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "821 messaggi compattati · 21322 token su 21492 · scheda si", "quando": "2026-12-04 17:09:35"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 9261, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:09:42"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "824 messaggi compattati · 21421 token su 21492 · scheda si", "quando": "2026-12-04 17:11:54"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "ms": 33587, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:12:25"}
-{"tipo": "memoria", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "830 messaggi compattati · 21432 token su 21492 · scheda si", "quando": "2026-12-04 17:12:30"}
-{"tipo": "igiene", "provider": "nscale", "modello": "Qwen/Qwen3.8-27B", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-04 17:13:12"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "877 messaggi compattati · 12620 token su 12662 · scheda si", "quando": "2026-12-04 17:13:13"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 49770, "tentativi": 2, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:13:18"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "887 messaggi compattati · 12600 token su 12662 · scheda si", "quando": "2026-12-04 17:18:14"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 8334, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:18:21"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "896 messaggi compattati · 12387 token su 12662 · scheda si", "quando": "2026-12-04 17:36:59"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 12288, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:37:07"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "896 messaggi compattati · 12482 token su 12662 · scheda si", "quando": "2026-12-04 17:41:49"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 7794, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:41:55"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "911 messaggi compattati · 12021 token su 12662 · scheda si", "quando": "2026-12-04 17:54:50"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 9769, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:54:56"}
-{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "912 messaggi compattati · 12260 token su 12662 · scheda si", "quando": "2026-12-04 17:57:23"}
-{"tipo": "richiesta", "agente": "ses_dbec3f5f7ffe1d4NNF9n8YKj5i", "politica": "gruppo:code", "rotta": "riserva", "provider": "mistral", "modello": "codestral-latest", "ms": 7931, "tentativi": 1, "risparmio_car": 10503, "max_out": 8000, "quando": "2026-12-04 17:57:29"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:00"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:01"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:01"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:02"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:02"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:03"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:03"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:04"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:05"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:05"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:06"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:08"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:09"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:09"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:10"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:11"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:11"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:12"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:13"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:13"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:14"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:15"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:15"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:16"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:18"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:18"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:19"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:20"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:20"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:21"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:21"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:22"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:22"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:23"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:23"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:24"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:24"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:25"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:25"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:26"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:28"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:29"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:29"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:30"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:30"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:31"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:31"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:32"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:32"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:33"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:33"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:34"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:34"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:35"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:35"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:36"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:38"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:39"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:39"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:40"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:40"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:41"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:41"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:42"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:42"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:43"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:44"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:44"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 2, "quando": "2026-11-04 14:43:45"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:45"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:46"}
+{"tipo": "richiesta", "agente": "cervello-bab8b59dd620090c", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7536, "quando": "2026-11-04 14:43:56"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13613, "quando": "2026-11-04 14:45:05"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 4846, "quando": "2026-11-04 14:45:16"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 10184, "quando": "2026-11-04 14:45:30"}
+{"tipo": "richiesta", "agente": "cervello-b097ea0562032648", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 3595, "quando": "2026-11-04 15:15:00"}
+{"tipo": "richiesta", "agente": "cervello-b097ea0562032648", "politica": "auto", "rotta": "riserva", "provider": "tokenharbor", "modello": "deepseek-v4-flash:free", "ms": 58014, "tentativi": 1, "risparmio_car": 14912, "quando": "2026-11-04 15:15:54"}
+{"tipo": "richiesta", "agente": "cervello-b097ea0562032648", "politica": "auto", "rotta": "riserva", "provider": "tokenharbor", "modello": "deepseek-v4-flash:free", "ms": 92425, "tentativi": 1, "risparmio_car": 14912, "quando": "2026-11-04 15:17:29"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 2555, "quando": "2026-11-04 15:31:10"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 4085, "quando": "2026-11-04 15:31:17"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 24712, "quando": "2026-11-04 15:32:12"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 6733, "quando": "2026-11-04 15:32:24"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 79474, "quando": "2026-11-04 15:32:41"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 19977, "quando": "2026-11-04 15:32:46"}
+{"tipo": "cache", "agente": "cervello-168fedf2616d6d39", "rotta": "cache", "ms": 0, "quando": "2026-11-04 15:33:35"}
+{"tipo": "cache", "agente": "cervello-a6329df7ee2e09f2", "rotta": "cache", "ms": 0, "quando": "2026-11-04 15:33:40"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7802, "quando": "2026-11-04 15:33:44"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 19809, "quando": "2026-11-04 15:34:21"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 35765, "quando": "2026-11-04 15:35:00"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 18007, "quando": "2026-11-04 15:35:21"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 29513, "quando": "2026-11-04 15:35:25"}
+{"tipo": "richiesta", "agente": "cervello-bab8b59dd620090c", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 1869, "quando": "2026-11-04 15:35:41"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 55200, "quando": "2026-11-04 15:36:19"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 43226, "quando": "2026-11-04 15:36:26"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7468, "quando": "2026-11-04 15:36:35"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "tokenharbor", "modello": "deepseek-v4-flash:free", "ms": 91883, "tentativi": 1, "risparmio_car": 38957, "quando": "2026-11-04 15:37:55"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "tokenharbor", "modello": "deepseek-v4-flash:free", "ms": 48626, "tentativi": 1, "risparmio_car": 38957, "quando": "2026-11-04 15:38:47"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 12924, "quando": "2026-11-04 15:39:03"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 20959, "quando": "2026-11-04 15:39:27"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 24057, "quando": "2026-11-04 15:39:55"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 6290, "quando": "2026-11-04 15:44:14"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13010, "quando": "2026-11-04 15:44:22"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 12896, "quando": "2026-11-04 15:44:38"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 3522, "quando": "2026-11-04 15:44:42"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7191, "quando": "2026-11-04 16:20:45"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 6815, "quando": "2026-11-04 16:20:47"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 4019, "quando": "2026-11-04 16:21:23"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 2174, "quando": "2026-11-04 16:21:30"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 5384, "quando": "2026-11-04 16:21:36"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 1855, "quando": "2026-11-04 16:21:39"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 2020, "quando": "2026-11-04 16:21:43"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 5550, "quando": "2026-11-04 16:21:49"}
+{"tipo": "cache", "agente": "cervello-168fedf2616d6d39", "rotta": "cache", "ms": 0, "quando": "2026-11-04 16:22:38"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 6167, "quando": "2026-11-04 16:22:45"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 5571, "quando": "2026-11-04 16:27:57"}
+{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-11-13 23:13:13"}
+{"tipo": "sentinella", "nota": "fonti quote aggiornate: FREE-LLM-API-Provider (push 2026-11-13) · awesome-freellm-apis (push 2026-11-13) — ricontrollare portiere_quote.txt", "quando": "2026-11-13 23:39:29"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 19016, "quando": "2026-11-13 23:39:47"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 99304, "tentativi": 1, "risparmio_car": 18021, "quando": "2026-11-13 23:41:54"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 10099, "quando": "2026-11-13 23:42:06"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 19562, "quando": "2026-11-13 23:42:29"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 97758, "tentativi": 1, "risparmio_car": 18021, "quando": "2026-11-13 23:44:09"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 95389, "tentativi": 1, "risparmio_car": 18021, "quando": "2026-11-13 23:45:53"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 27026, "quando": "2026-11-13 23:46:25"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 125161, "tentativi": 1, "risparmio_car": 18021, "quando": "2026-11-13 23:48:33"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 24269, "quando": "2026-11-13 23:49:00"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 60558, "quando": "2026-11-13 23:50:58"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 9010, "quando": "2026-11-13 23:52:11"}
+{"tipo": "compressione", "nota": "motore: 50735 -> 3318 caratteri (-93%)", "quando": "2026-11-13 23:54:00"}
+{"tipo": "richiesta", "agente": "prova-compressione", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 58167, "quando": "2026-11-13 23:54:58"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 18012, "quando": "2026-11-14 00:01:15"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 18979, "quando": "2026-11-14 00:01:16"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 36875, "quando": "2026-11-14 00:01:54"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 107037, "tentativi": 1, "quando": "2026-11-14 00:01:59"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 41838, "quando": "2026-11-14 00:02:37"}
+{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "timeout", "tentativo": 1, "quando": "2026-11-14 00:02:47"}
+{"tipo": "errore-riserva", "provider": "cloudflare", "modello": "eaf31752-a074-441f-8b70-d593255d2811", "errore": "altro", "codice": 400, "tentativo": 2, "quando": "2026-11-14 00:02:47"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "simplellm", "modello": "free-Llama-3.1-8B-Instruct", "ms": 151552, "tentativi": 3, "quando": "2026-11-14 00:02:48"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 12378, "quando": "2026-11-14 00:02:51"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 9474, "quando": "2026-11-14 00:03:02"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8410, "quando": "2026-11-14 00:03:11"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13813, "quando": "2026-11-14 00:03:26"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8051, "quando": "2026-11-14 00:03:36"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8317, "quando": "2026-11-14 00:03:45"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 49131, "quando": "2026-11-14 00:04:35"}
+{"tipo": "errore-riserva", "provider": "dreamprompting", "modello": "google/gemini-3.1-flash-lite", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-11-14 01:59:06"}
+{"tipo": "errore-riserva", "provider": "kilo", "modello": "google/gemini-3.1-flash-lite", "errore": "chiave", "codice": 401, "tentativo": 2, "quando": "2026-11-14 01:59:07"}
+{"tipo": "errore-riserva", "provider": "blockrun", "modello": "google/gemini-3.1-flash-lite", "errore": "breve", "codice": 402, "tentativo": 4, "quando": "2026-11-14 01:59:14"}
+{"tipo": "errore-riserva", "provider": "requesty", "modello": "google/gemini-3.1-flash-lite", "errore": "breve", "codice": 402, "tentativo": 5, "quando": "2026-11-14 01:59:15"}
+{"tipo": "fallita", "agente": "vision-reel-test", "politica": "google/gemini-3.1-flash-lite", "rotta": "nessuna", "quando": "2026-11-14 01:59:15"}
