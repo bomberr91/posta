@@ -1,4 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:08"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:09"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:09"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:10"}
@@ -148,3 +147,4 @@
 {"tipo": "memoria", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "nota": "64 messaggi compattati · 21471 token su 21492 · scheda si", "quando": "2026-12-07 14:55:10"}
 {"tipo": "richiesta", "agente": "ses_dafc32738ffe0qMpSjPKl5xBvx", "politica": "gruppo:code", "rotta": "riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "ms": 36186, "tentativi": 1, "risparmio_car": 10170, "max_out": 8000, "quando": "2026-12-07 14:55:45"}
 {"tipo": "memoria", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "nota": "43 messaggi compattati · 21128 token su 21492 · scheda si", "quando": "2026-12-07 15:02:55"}
+{"tipo": "richiesta", "agente": "ses_dafc32738ffe0qMpSjPKl5xBvx", "politica": "gruppo:code", "rotta": "riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "ms": 35757, "tentativi": 1, "risparmio_car": 10170, "max_out": 8000, "quando": "2026-12-07 15:03:30"}
