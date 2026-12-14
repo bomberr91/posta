@@ -1,4 +1,4 @@
-# SearXNG persistente — 2026-12-09T17:14:21+01:00 — repo=/home/agenti/posta
+# SearXNG persistente — 2026-12-14T15:08:16+01:00 — repo=/home/agenti/posta
 non attivo: avvio l'istanza
 via Docker
 Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?
