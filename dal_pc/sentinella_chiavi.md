@@ -1,41 +1,41 @@
-# 🛡️ Sentinella delle chiavi — 14/12/2026 15:08
+# 🛡️ Sentinella delle chiavi — 15/12/2026 10:31
 
 ## 1. Catalogo freellmapi
 ```
-catalogo 2026.12.13.8ac8ac · 30 provider · 319 modelli · 136 quirk
+catalogo 2026.12.15 · 30 provider · 320 modelli · 136 quirk
 scritto: /home/agenti/posta/lavori/catalogo_freellmapi.json
 ```
 
 ## 2. Appello (solo i problemi)
 ```
-  [32m✓[0m Mistral              1630 ms  ha risposto davvero (mistral-code-latest)
-  · Moondream          non-chat: escluso dall'appello (il cervello lo usa su richiesta)
-  [31m✗[0m Nscale               1458 ms  {"error":{"message":"No matching route found. It is likely because the model specified in 
-  [32m✓[0m NVIDIA              53872 ms  ha risposto davvero (stepfun-ai/step-5-preview)
-  [33m◐[0m OpenCode Zen          990 ms  limite o credito finito adesso
-  [32m✓[0m OpenRouter           2257 ms  ha risposto davvero (nvidia/nemotron-3.5-super-vl:free)
-  [33m◐[0m OrcaRouter            635 ms  limite o credito finito adesso
-  [32m✓[0m Plugsky              3430 ms  ha risposto davvero (plugsky-micro)
+  [33m◐[0m Api.Airforce         3087 ms  limite o credito finito adesso
+  [31m✗[0m BlazeAPI             1737 ms  {"error":{"message":"Model \"free/allam-2-7b\" not found or unavailable.","type":"invalid_
+  [31m✗[0m CLōD                1305 ms  chiave rifiutata
+  [33m◐[0m Google AI Studio     5809 ms  limite o credito finito adesso
+  [32m✓[0m Gizmo                3807 ms  ha risposto davvero (nvidia/nemotron-3.5-lightning:free)
+  [32m✓[0m Kilo (senza chiave)   2777 ms  ha risposto davvero (nvidia/nemotron-3.5-super-vl:free)
+  [31m✗[0m LLM7                 2015 ms  {"error":{"message":"Model 'DeepSeek-V4-Flash-0731' is currently unavailable.","type":"inv
+  [33m◐[0m LLMTR                4274 ms  limite o credito finito adesso
+  [33m◐[0m Lucidity             3032 ms  limite o credito finito adesso
+  [31m✗[0m Nscale               2512 ms  {"error":{"message":"No matching route found. It is likely because the model specified in 
+  [33m◐[0m OpenCode Zen         1503 ms  limite o credito finito adesso
+  [33m◐[0m OrcaRouter           1673 ms  limite o credito finito adesso
   [33m—[0m Qdrant Cloud       nessuna chiave nel portachiavi
-  [31m✗[0m Router9              1468 ms  {"error":{"code":"model_requires_upgrade","message":"Model \"deepseek/deepseek-v4-flash\" 
-  [32m✓[0m Routeway             1320 ms  ha risposto davvero (gemma-4-26b-a4b-it-chimerax:free)
-  [33m◐[0m Sail                 1475 ms  limite o credito finito adesso
-  [32m✓[0m SeaLION              7435 ms  ha risposto davvero (aisingapore/Qwen-SEA-LION-v4.5-27B-IT)
-  [32m✓[0m Septor Labs         12607 ms  ha risposto davvero (minimax-m2.5-free)
-  [31m✗[0m SimpleLLM             437 ms  {"error":{"message":"Modell nicht gefunden oder nicht aktiviert","type":"error","code":"mo
-  · Speechify          non-chat: escluso dall'appello (il cervello lo usa su richiesta)
-  [33m◐[0m Speka                1043 ms  limite o credito finito adesso
-  [31m✗[0m Typhoon             42052 ms  non raggiungibile
-  [31m✗[0m UnoRouter            1092 ms  {"error":{"code":"model_not_found","message":"Model \"qwen/qwen3.8-27b\" is not offered he
-  · WaveSpeedAI        non-chat: escluso dall'appello (il cervello lo usa su richiesta)
-  [31m✗[0m xKiro                1010 ms  chiave rifiutata
-  [33m◐[0m Zhipu                1523 ms  limite o credito finito adesso
+  [32m✓[0m Requesty             2356 ms  ha risposto davvero (nvidia/nemotron-3-ultra-550b-a55b)
+  [31m✗[0m Router9              3308 ms  {"error":{"code":"model_requires_upgrade","message":"Model \"deepseek/deepseek-v4-flash\" 
+  [33m◐[0m Sail                 1860 ms  limite o credito finito adesso
+  [31m✗[0m SimpleLLM            2518 ms  {"error":{"message":"Modell nicht gefunden oder nicht aktiviert","type":"error","code":"mo
+  [33m◐[0m Speka                1600 ms  limite o credito finito adesso
+  [31m✗[0m Typhoon             32397 ms  non raggiungibile
+  [31m✗[0m UnoRouter            4562 ms  {"error":{"code":"model_not_found","message":"Model \"qwen/qwen3.8-27b\" is not offered he
+  [31m✗[0m xKiro                 810 ms  chiave rifiutata
+  [32m✓[0m Zhipu                4420 ms  ha risposto davvero (glm-4.7-flash)
 
   Rapporto: /home/agenti/posta/dal_pc/appello_chiavi.md
   Riserva pronta: /home/agenti/.posta_appello.json
 ```
 
-riserva ora: 25 su 61 provider
+riserva ora: 12 su 61 provider
 
 ## 3. NavyAI (sentinella dedicata)
 ```
@@ -51,7 +51,7 @@ check-in non eseguito: o non e' l'ora (dopo le 18:05), o il browser degli agenti
 
 ## 6. Servizi parcheggiati (Waterfall, NavyAI)
 ```
-# 📡 Sentinella dei servizi parcheggiati — 14/12/2026 15:09
+# 📡 Sentinella dei servizi parcheggiati — 15/12/2026 10:32
 
 Ogni giorno bussa a Waterfall e NavyAI (parcheggiati, fuori dal roster): aspettiamo che si muovano da soli.
 
