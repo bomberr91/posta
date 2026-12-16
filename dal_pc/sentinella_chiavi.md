@@ -50,3 +50,10 @@ NavyAI: chiave trovata (51 caratteri)
 check-in non eseguito: o non e' l'ora (dopo le 18:05), o il browser degli agenti non risponde, o e' gia' stato fatto oggi.
 
 ## 6. Servizi parcheggiati (Waterfall, NavyAI)
+```
+# 📡 Sentinella dei servizi parcheggiati — 16/12/2026 09:35
+
+Ogni giorno bussa a Waterfall e NavyAI (parcheggiati, fuori dal roster): aspettiamo che si muovano da soli.
+
+--- fine sentinella servizi ---
+```
