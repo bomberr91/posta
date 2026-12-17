@@ -1,5 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:36"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:38"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:39"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:39"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:40"}
@@ -148,3 +146,5 @@
 {"tipo": "memoria", "provider": "sail", "modello": "moonshotai/Kimi-K3.1-Pro", "nota": "34 messaggi compattati · 39830 token su 40000 · scheda si", "quando": "2026-12-17 11:25:46"}
 {"tipo": "memoria", "provider": "cohere", "modello": "command-a-reasoning-08-2025", "nota": "82 messaggi compattati · 3879 token su 5521 · scheda si", "quando": "2026-12-17 11:25:46"}
 {"tipo": "richiesta", "agente": "ses_d8197be40ffeuQEsiiYX34Iz78", "politica": "gruppo:code", "rotta": "riserva", "provider": "cohere", "modello": "command-a-reasoning-08-2025", "ms": 9653, "tentativi": 2, "risparmio_car": 10359, "max_out": 8000, "quando": "2026-12-17 11:25:54"}
+{"tipo": "memoria", "provider": "cohere", "modello": "command-a-reasoning-08-2025", "nota": "69 messaggi compattati · 4915 token su 5521 · scheda si", "quando": "2026-12-17 11:36:40"}
+{"tipo": "richiesta", "agente": "ses_d8197be40ffeuQEsiiYX34Iz78", "politica": "gruppo:code", "rotta": "riserva", "provider": "cohere", "modello": "command-a-reasoning-08-2025", "ms": 13848, "tentativi": 1, "risparmio_car": 10359, "max_out": 8000, "quando": "2026-12-17 11:36:53"}
