@@ -1,9 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:00"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:01"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:01"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:02"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:02"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:03"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:03"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:04"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:05"}
@@ -148,3 +142,9 @@
 {"tipo": "errore-riserva", "provider": "blockrun", "modello": "google/gemini-3.1-flash-lite", "errore": "breve", "codice": 402, "tentativo": 4, "quando": "2026-11-14 01:59:14"}
 {"tipo": "errore-riserva", "provider": "requesty", "modello": "google/gemini-3.1-flash-lite", "errore": "breve", "codice": 402, "tentativo": 5, "quando": "2026-11-14 01:59:15"}
 {"tipo": "fallita", "agente": "vision-reel-test", "politica": "google/gemini-3.1-flash-lite", "rotta": "nessuna", "quando": "2026-11-14 01:59:15"}
+{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-17 12:24:07"}
+{"tipo": "memoria", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "nota": "57 messaggi compattati · 10745 token su 21492 · scheda si", "quando": "2026-12-17 12:24:07"}
+{"tipo": "errore-riserva", "provider": "xkiro", "modello": "qwen/qwen3-coder-plus:free", "errore": "chiave", "codice": 401, "tentativo": 1, "quando": "2026-12-17 12:24:08"}
+{"tipo": "memoria", "provider": "sail", "modello": "moonshotai/Kimi-K3.1-Pro", "nota": "54 messaggi compattati · 12242 token su 40000 · scheda si", "quando": "2026-12-17 12:24:08"}
+{"tipo": "errore-riserva", "provider": "sail", "modello": "moonshotai/Kimi-K3.1-Pro", "errore": "quota", "codice": 402, "tentativo": 2, "quando": "2026-12-17 12:24:10"}
+{"tipo": "memoria", "provider": "cohere", "modello": "command-a-reasoning-08-2025", "nota": "77 messaggi compattati · 5364 token su 5521 · scheda si", "quando": "2026-12-17 12:24:11"}
