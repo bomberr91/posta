@@ -1,9 +1,3 @@
-{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7191, "quando": "2026-11-04 16:20:45"}
-{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 6815, "quando": "2026-11-04 16:20:47"}
-{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 4019, "quando": "2026-11-04 16:21:23"}
-{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 2174, "quando": "2026-11-04 16:21:30"}
-{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 5384, "quando": "2026-11-04 16:21:36"}
-{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 1855, "quando": "2026-11-04 16:21:39"}
 {"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 2020, "quando": "2026-11-04 16:21:43"}
 {"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 5550, "quando": "2026-11-04 16:21:49"}
 {"tipo": "cache", "agente": "cervello-168fedf2616d6d39", "rotta": "cache", "ms": 0, "quando": "2026-11-04 16:22:38"}
@@ -148,3 +142,9 @@
 {"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "152 messaggi compattati · 2226 token su 2000 · scheda si", "quando": "2026-12-17 13:36:24"}
 {"tipo": "richiesta", "agente": "ses_d8197be40ffeuQEsiiYX34Iz78", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 30223, "tentativi": 1, "risparmio_car": 10359, "max_out": 8000, "quando": "2026-12-17 13:36:53"}
 {"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "157 messaggi compattati · 2309 token su 2000 · scheda si", "quando": "2026-12-17 13:36:55"}
+{"tipo": "richiesta", "agente": "ses_d8197be40ffeuQEsiiYX34Iz78", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 26904, "tentativi": 1, "risparmio_car": 10359, "max_out": 8000, "quando": "2026-12-17 13:37:22"}
+{"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "156 messaggi compattati · 2603 token su 2000 · scheda si", "quando": "2026-12-17 13:37:23"}
+{"tipo": "richiesta", "agente": "ses_d8197be40ffeuQEsiiYX34Iz78", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 16516, "tentativi": 1, "risparmio_car": 10359, "max_out": 8000, "quando": "2026-12-17 13:37:39"}
+{"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "158 messaggi compattati · 2394 token su 2000 · scheda si", "quando": "2026-12-17 13:37:41"}
+{"tipo": "richiesta", "agente": "ses_d8197be40ffeuQEsiiYX34Iz78", "politica": "gruppo:deepseek", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 8440, "tentativi": 1, "risparmio_car": 10359, "max_out": 8000, "quando": "2026-12-17 13:37:49"}
+{"tipo": "memoria", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "nota": "162 messaggi compattati · 2235 token su 2000 · scheda si", "quando": "2026-12-17 13:37:51"}
