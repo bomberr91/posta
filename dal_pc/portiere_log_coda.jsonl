@@ -1,15 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:15"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:16"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:18"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:18"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:19"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:20"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:20"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:21"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:21"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:22"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:22"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:23"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:23"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:24"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:24"}
@@ -148,3 +136,15 @@
 {"tipo": "errore-riserva", "provider": "pollinations", "modello": "openai-fast", "errore": "modello", "codice": 400, "tentativo": 3, "quando": "2026-12-19 12:32:50"}
 {"tipo": "igiene", "provider": "ghmodels", "modello": "openai/gpt-4.1", "nota": "200 con testo nudo (non JSON): accettato", "quando": "2026-12-19 12:32:51"}
 {"tipo": "richiesta", "agente": "ses_d8197be40ffeuQEsiiYX34Iz78", "politica": "auto", "rotta": "riserva", "provider": "ghmodels", "modello": "openai/gpt-4.1", "ms": 13463, "tentativi": 4, "risparmio_car": 10359, "max_out": 8000, "quando": "2026-12-19 12:32:51"}
+{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "94 messaggi compattati · 2469 token su 2000 · scheda si", "quando": "2026-12-19 12:46:54"}
+{"tipo": "errore-riserva", "provider": "mistral", "modello": "codestral-latest", "errore": "altro", "codice": 422, "tentativo": 1, "quando": "2026-12-19 12:46:55"}
+{"tipo": "memoria", "provider": "opencode", "modello": "glm-5.3-flash-free", "nota": "54 messaggi compattati · 39971 token su 40000 · scheda si", "quando": "2026-12-19 12:46:55"}
+{"tipo": "modello-vecchio", "provider": "opencode", "modello": "glm-5.3-flash-free", "codice": 400, "nota": "ripiego su mimo-v2.6-flash-free", "quando": "2026-12-19 12:46:56"}
+{"tipo": "errore-riserva", "provider": "opencode", "modello": "mimo-v2.6-flash-free", "errore": "breve", "codice": 429, "tentativo": 4, "quando": "2026-12-19 12:47:01"}
+{"tipo": "memoria", "provider": "llmtr", "modello": "qwen/qwen3.8-27b-free", "nota": "90 messaggi compattati · 20565 token su 21492 · scheda si", "quando": "2026-12-19 12:47:01"}
+{"tipo": "errore-riserva", "provider": "llmtr", "modello": "qwen/qwen3.8-27b-free", "errore": "passeggero", "codice": 503, "tentativo": 5, "quando": "2026-12-19 12:47:04"}
+{"tipo": "fallita", "agente": "ses_d8197be40ffeuQEsiiYX34Iz78", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-19 12:47:04"}
+{"tipo": "memoria", "provider": "mistral", "modello": "codestral-latest", "nota": "94 messaggi compattati · 2469 token su 2000 · scheda si", "quando": "2026-12-19 12:47:04"}
+{"tipo": "memoria", "provider": "opencode", "modello": "glm-5.3-flash-free", "nota": "54 messaggi compattati · 39971 token su 40000 · scheda si", "quando": "2026-12-19 12:47:04"}
+{"tipo": "memoria", "provider": "llmtr", "modello": "qwen/qwen3.8-27b-free", "nota": "90 messaggi compattati · 20565 token su 21492 · scheda si", "quando": "2026-12-19 12:47:04"}
+{"tipo": "memoria", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "nota": "97 messaggi compattati · 4595 token su 4671 · scheda si", "quando": "2026-12-19 12:47:05"}
