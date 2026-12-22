@@ -1,4 +1,4 @@
-# 📡 Sentinella dei servizi parcheggiati — 21/12/2026 01:36
+# 📡 Sentinella dei servizi parcheggiati — 22/12/2026 11:28
 
 Ogni giorno bussa a Waterfall e NavyAI (parcheggiati, fuori dal roster): aspettiamo che si muovano da soli.
 
