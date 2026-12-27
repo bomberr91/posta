@@ -1,16 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:18"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:19"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:20"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:20"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:21"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:21"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:22"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:22"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:23"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:23"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:24"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:24"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:25"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:25"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:26"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:28"}
@@ -148,3 +135,16 @@
 {"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 00:52:18"}
 {"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 00:52:18"}
 {"tipo": "compressione", "nota": "motore: 235816 -> 228437 caratteri (-3%)", "quando": "2026-12-28 00:52:31"}
+{"tipo": "errore-riserva", "provider": "zhipu", "modello": "glm-4.7-flash", "errore": "timeout", "tentativo": 1, "quando": "2026-12-28 00:53:33"}
+{"tipo": "errore-riserva", "provider": "pollinations", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 2, "quando": "2026-12-28 00:53:34"}
+{"tipo": "errore-riserva", "provider": "cloudflare", "modello": "eaf31752-a074-441f-8b70-d593255d2811", "errore": "altro", "codice": 400, "tentativo": 3, "quando": "2026-12-28 00:53:38"}
+{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 4, "quando": "2026-12-28 00:53:39"}
+{"tipo": "errore-riserva", "provider": "freeai", "modello": "qwen7b", "errore": "contesto", "codice": 400, "tentativo": 5, "quando": "2026-12-28 00:53:41"}
+{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "extra", "rotta": "nessuna", "quando": "2026-12-28 00:53:41"}
+{"tipo": "compressione", "nota": "motore: 235816 -> 228437 caratteri (-3%)", "quando": "2026-12-28 00:53:44"}
+{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "altro", "codice": 400, "tentativo": 1, "quando": "2026-12-28 00:53:48"}
+{"tipo": "errore-riserva", "provider": "pollinations", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 2, "quando": "2026-12-28 00:53:49"}
+{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 3, "quando": "2026-12-28 00:53:50"}
+{"tipo": "errore-riserva", "provider": "freeai", "modello": "qwen7b", "errore": "contesto", "codice": 400, "tentativo": 4, "quando": "2026-12-28 00:53:52"}
+{"tipo": "errore-riserva", "provider": "kilo", "modello": "nvidia/nemotron-3.5-super-vl:free", "errore": "chiave", "codice": 401, "tentativo": 5, "quando": "2026-12-28 00:53:53"}
+{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "extra", "rotta": "nessuna", "quando": "2026-12-28 00:53:53"}
