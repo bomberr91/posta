@@ -1,7 +1,3 @@
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 02:06:45"}
-{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 02:06:45"}
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 02:06:46"}
-{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 02:06:46"}
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 02:07:31"}
 {"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 02:07:31"}
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 02:07:33"}
@@ -148,3 +144,7 @@
 {"tipo": "fallita", "agente": "cervello-62d675fdf3798ad7", "politica": "pin:clod", "rotta": "riserva", "quando": "2026-12-28 03:24:22"}
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "altro", "codice": 400, "tentativo": 1, "nota": "{\"error\":{\"message\":\"'messages.2' : for 'role:assistant' the following must be satisfied[('messages.2' : property 'reasoning_content' is unsupported)]\",\"type\":\"invalid_request_error\"}}", "quando": "2026-12-28 03:25:20"}
 {"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "pin:groq", "rotta": "riserva", "quando": "2026-12-28 03:25:20"}
+{"tipo": "errore-riserva", "provider": "clod", "modello": "Trinity Mini", "errore": "chiave", "codice": 401, "tentativo": 1, "nota": "{\"error\":{\"message\":\"Invalid API key format\",\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"param\":null,\"request_id\":\"req_16e36e450fa14f82ac71e14c\"}}", "quando": "2026-12-28 03:26:02"}
+{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "pin:clod", "rotta": "riserva", "quando": "2026-12-28 03:26:02"}
+{"tipo": "errore-riserva", "provider": "cohere", "modello": "command-r-plus-08-2024", "errore": "altro", "codice": 400, "tentativo": 1, "nota": "{\"error\":{\"message\":\"invalid request: invalid message provided at index 1: thinking content is not allowed in chat history for non-reasoning models. Please remove thinking content or use a reasoning model.\",\"type\":\"Bad Request\",\"param\":null", "quando": "2026-12-28 03:26:34"}
+{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "pin:cohere", "rotta": "riserva", "quando": "2026-12-28 03:26:34"}
