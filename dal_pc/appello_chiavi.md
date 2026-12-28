@@ -1,59 +1,52 @@
-# 🗣️ Appello delle chiavi — 28/12/2026 01:06
+# 🗣️ Appello delle chiavi — 28/12/2026 03:01
 
-Chiavi provate: 53
+Chiavi provate: 46
 
 | Provider | Esito | ms | Nota |
 |---|---|---|---|
-| AgentRouter | 🟡 strano | 3391 | elenco modelli: risposta 404 |
-| Agnes AI | 🟡 strano | 2490 | elenco modelli: risposta 404 |
-| AI Horde | 🟡 strano | 1969 | elenco modelli: risposta 404 |
-| Aion Labs | 🟡 strano | 2450 | elenco modelli: risposta 404 |
-| AnyAPI | 🟡 strano | 1746 | elenco modelli: risposta 403 |
-| Api.Airforce | 🟡 strano | 2250 | elenco modelli: risposta 404 |
-| BazaarLink | 🟡 strano | 3640 | elenco modelli: risposta 404 |
-| BlazeAPI | 🟡 strano | 925 | elenco modelli: risposta 302 |
-| BlockRun | 🟡 strano | 1345 | elenco modelli: risposta 404 |
-| CLōD | 🟡 strano | 3039 | elenco modelli: risposta 404 |
-| Cloudflare Workers AI | ✅ risponde | 2937 | chiave valida · modello visto: eaf31752-a074-441f-8b70-d593255d2811 |
-| Cohere | 🟡 strano | 2127 | elenco modelli: risposta 404 |
-| DreamPrompting | 🟡 strano | 2091 | elenco modelli: risposta 404 |
-| ElectronHub | 🟡 strano | 870 | elenco modelli: risposta 403 |
-| FreeAI | 🟡 strano | 1634 | elenco modelli: risposta 404 |
-| Google AI Studio | 🟡 strano | 2058 | elenco modelli: risposta 404 |
-| GitHub Models | ✅ risponde | 2643 | chiave valida · modello visto: openai/gpt-4.1 |
-| Gizmo | 🟡 strano | 1655 | elenco modelli: risposta 404 |
-| Groq | 🟡 strano | 1621 | elenco modelli: risposta 404 |
-| Inferbase | 🟡 strano | 1678 | elenco modelli: risposta 404 |
-| Jina AI | 🟡 strano | 982 | elenco modelli: risposta 404 |
-| Kilo (senza chiave) | 🟡 strano | 1801 | elenco modelli: risposta 404 |
-| LLM7 | 🟡 strano | 905 | elenco modelli: risposta 404 |
-| LLMTR | 🟡 strano | 1316 | elenco modelli: risposta 301 |
-| Logfare | 🟡 strano | 936 | elenco modelli: risposta 404 |
-| Lucidity | 🟡 strano | 1039 | elenco modelli: risposta 404 |
-| Mistral | 🟡 strano | 1770 | elenco modelli: risposta 404 |
-| Moondream | 🟡 strano | 858 | elenco modelli: risposta 401 |
-| Nscale | 🟡 strano | 951 | elenco modelli: risposta 404 |
-| NVIDIA | 🟡 strano | 1711 | elenco modelli: risposta 404 |
-| OpenCode Zen | 🟡 strano | 2179 | elenco modelli: risposta 404 |
-| OpenRouter | 🟡 strano | 2003 | elenco modelli: risposta 404 |
-| OrcaRouter | 🟡 strano | 2795 | elenco modelli: risposta 404 |
-| Plugsky | 🟡 strano | 930 | elenco modelli: risposta 301 |
-| Pollinations | ✅ risponde | 2106 | chiave valida · modello visto: openai-fast |
-| Pollinations (senza chiave) | ✅ risponde | 846 | chiave valida · modello visto: openai-fast |
-| Pollinations (immagini, senza chiave) | ✅ risponde | 1385 | chiave valida · modello visto: flux |
+| AgentRouter | 🟡 strano | 6278 | {"error":{"message":"当前分组 default 下对于模型 gpt-5.6-sol 无可用渠道 (req |
+| Agnes AI | ✅ risponde | 1463 | ha risposto davvero (agnes-3.0-flash) |
+| AI Horde | 🟡 strano | 5674 | {"error":{"message":"The model 'koboldcpp/gemma-4-26B-A4B-it-ultra-uncensored-heretic' is  |
+| Aion Labs | 🟡 occupato adesso | 3307 | limite o credito finito adesso |
+| AnyAPI | 🟡 occupato adesso | 2286 | limite o credito finito adesso |
+| Api.Airforce | 🟡 strano | 4108 | {"error":{"message":"This model has been discontinued: 'ministral-14b-latest' is no longer |
+| BazaarLink | 🟡 occupato adesso | 4478 | limite o credito finito adesso |
+| BlazeAPI | 🟡 strano | 625 | {"error":{"message":"Model \"free/claude-haiku-4.5\" not found or unavailable.","type":"in |
+| BlockRun | ✅ risponde | 2342 | ha risposto davvero (nvidia/nemotron-3-nano-omni-30b-a3b-reasoning) |
+| CLōD | 🔴 chiave rifiutata | 2819 | chiave rifiutata |
+| Cohere | ✅ risponde | 2550 | ha risposto davvero (command-a-plus-05-2026) |
+| DreamPrompting | 🟡 occupato adesso | 656 | limite o credito finito adesso |
+| ElectronHub | ✅ risponde | 4111 | ha risposto davvero (qwen3.8-flash) |
+| FreeAI | ✅ risponde | 2178 | ha risposto davvero (qwen7b) |
+| Google AI Studio | ⚪ non raggiungibile | 91504 | non raggiungibile |
+| Gizmo | ✅ risponde | 4479 | ha risposto davvero (nvidia/nemotron-3.5-lightning:free) |
+| Groq | ✅ risponde | 2072 | ha risposto davvero (qwen/qwen3.8-27b) |
+| Inferbase | 🟡 occupato adesso | 1307 | limite o credito finito adesso |
+| Jina AI | · non-chat (escluso) | 713 | escluso dall'appello (tipo: embedding) - il cervello lo usa su richiesta |
+| Kilo (senza chiave) | ✅ risponde | 1883 | ha risposto davvero (nvidia/nemotron-3.5-super-vl:free) |
+| LLM7 | 🟡 strano | 1004 | {"error":{"message":"Model 'DeepSeek-V4-Flash-0731' is currently unavailable.","type":"inv |
+| LLMTR | 🟡 occupato adesso | 2037 | limite o credito finito adesso |
+| Logfare | ⚪ non raggiungibile | 738 | non raggiungibile |
+| Lucidity | 🟡 occupato adesso | 1759 | limite o credito finito adesso |
+| Mistral | ✅ risponde | 2432 | ha risposto davvero (mistral-code-latest) |
+| Moondream | · non-chat (escluso) | 624 | escluso dall'appello (tipo: visione) - il cervello lo usa su richiesta |
+| Nscale | 🟡 occupato adesso | 1161 | limite o credito finito adesso |
+| NVIDIA | ⚪ non raggiungibile | 91297 | non raggiungibile |
+| OpenCode Zen | 🟡 occupato adesso | 1188 | limite o credito finito adesso |
+| OpenRouter | ✅ risponde | 3098 | ha risposto davvero (nvidia/nemotron-3.5-super-vl:free) |
+| OrcaRouter | 🟡 occupato adesso | 2428 | limite o credito finito adesso |
+| Plugsky | ✅ risponde | 14050 | ha risposto davvero (plugsky-micro) |
 | Qdrant Cloud | — nessuna chiave | 0 | nessuna chiave nel portachiavi |
-| Requesty | 🟡 strano | 882 | elenco modelli: risposta 404 |
-| Router9 | 🟡 strano | 1310 | elenco modelli: risposta 404 |
-| Routeway | 🟡 strano | 2924 | elenco modelli: risposta 403 |
-| Sail | 🟡 strano | 1944 | elenco modelli: risposta 404 |
-| SeaLION | 🟡 strano | 1111 | elenco modelli: risposta 404 |
-| Septor Labs | 🟡 strano | 2687 | elenco modelli: risposta 404 |
-| SimpleLLM | 🟡 strano | 1085 | elenco modelli: risposta 404 |
-| Speechify | 🟡 strano | 998 | elenco modelli: risposta 404 |
-| Speka | ✅ risponde | 1316 | chiave valida · modello visto: nvidia/nemotron-3-ultra-550b-a55b |
-| Token Harbor | ✅ risponde | 1623 | chiave valida · modello visto: deepseek-v4-flash:free |
-| Typhoon | 🟡 strano | 12830 | elenco modelli: risposta 404 |
-| UnoRouter | 🟡 strano | 1265 | elenco modelli: risposta 403 |
-| WaveSpeedAI | 🟡 strano | 1061 | elenco modelli: risposta 404 |
-| xKiro | 🟡 strano | 2329 | elenco modelli: risposta 404 |
-| Zhipu | 🟡 strano | 1357 | elenco modelli: risposta 404 |
+| Requesty | ✅ risponde | 3832 | ha risposto davvero (google/gemma-4-31b-it) |
+| Router9 | 🟡 strano | 2010 | {"error":{"code":"model_requires_upgrade","message":"Model \"deepseek/deepseek-v4-flash\"  |
+| Routeway | ✅ risponde | 5463 | ha risposto davvero (gemma-4-26b-a4b-it-chimerax:free) |
+| Sail | 🟡 occupato adesso | 1657 | limite o credito finito adesso |
+| SeaLION | ✅ risponde | 4700 | ha risposto davvero (aisingapore/Qwen-SEA-LION-v4.5-27B-IT) |
+| Septor Labs | ✅ risponde | 5009 | ha risposto davvero (minimax-m2.5-free) |
+| SimpleLLM | 🟡 strano | 1073 | {"error":{"message":"Modell nicht gefunden oder nicht aktiviert","type":"error","code":"mo |
+| Speechify | · non-chat (escluso) | 543 | escluso dall'appello (tipo: voce) - il cervello lo usa su richiesta |
+| Typhoon | ✅ risponde | 26364 | ha risposto davvero (typhoon-v2.5-30b-a3b-instruct) |
+| UnoRouter | 🟡 strano | 1841 | {"error":{"code":"model_not_found","message":"Model \"qwen/qwen3.8-27b\" is not offered he |
+| WaveSpeedAI | · non-chat (escluso) | 759 | escluso dall'appello (tipo: video) - il cervello lo usa su richiesta |
+| xKiro | 🔴 chiave rifiutata | 928 | chiave rifiutata |
+| Zhipu | 🟡 occupato adesso | 1805 | limite o credito finito adesso |
