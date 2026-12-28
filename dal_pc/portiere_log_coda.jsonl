@@ -1,4 +1,3 @@
-{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "pollinationsfree", "modello": "openai-fast", "ms": 841, "tentativi": 1, "quando": "2026-12-28 01:34:50"}
 {"tipo": "bloccato", "agente": "cervello-fc80c19f3f342ce9", "modello": "openai/gpt-4.1", "rotta": "guardia", "quando": "2026-12-28 01:34:50"}
 {"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-flash-latest", "errore": "timeout", "tentativo": 1, "quando": "2026-12-28 01:40:05"}
 {"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-28 01:40:05"}
@@ -148,3 +147,4 @@
 {"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 02:35:34"}
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 02:35:35"}
 {"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 02:35:35"}
+{"tipo": "richiesta", "agente": "cervello-62d675fdf3798ad7", "politica": "pin:groq", "rotta": "riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "ms": 756, "tentativi": 1, "quando": "2026-12-28 02:51:58"}
