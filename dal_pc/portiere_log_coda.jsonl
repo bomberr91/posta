@@ -1,4 +1,3 @@
-{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 02:07:38"}
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 02:07:40"}
 {"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 02:07:40"}
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 02:07:41"}
@@ -148,3 +147,4 @@
 {"tipo": "errore-riserva", "provider": "cohere", "modello": "command-r-plus-08-2024", "errore": "timeout", "tentativo": 1, "quando": "2026-12-28 03:36:30"}
 {"tipo": "fallita", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:cohere", "rotta": "riserva", "quando": "2026-12-28 03:36:30"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:cohere", "rotta": "riserva", "provider": "cohere", "modello": "command-r-plus-08-2024", "ms": 22411, "tentativi": 1, "risparmio_car": 10460, "quando": "2026-12-28 03:36:55"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:cohere", "rotta": "riserva", "provider": "cohere", "modello": "command-r-plus-08-2024", "ms": 23824, "tentativi": 1, "risparmio_car": 10460, "quando": "2026-12-28 03:38:30"}
