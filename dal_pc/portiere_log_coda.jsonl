@@ -1,10 +1,3 @@
-{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 02:35:34"}
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 02:35:35"}
-{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 02:35:35"}
-{"tipo": "richiesta", "agente": "cervello-62d675fdf3798ad7", "politica": "pin:groq", "rotta": "riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "ms": 756, "tentativi": 1, "quando": "2026-12-28 02:51:58"}
-{"tipo": "richiesta", "agente": "cervello-62d675fdf3798ad7", "politica": "pin:groq", "rotta": "riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "ms": 561, "tentativi": 1, "quando": "2026-12-28 02:52:31"}
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 03:00:48"}
-{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 03:00:48"}
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 03:00:51"}
 {"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 03:00:51"}
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 03:00:56"}
@@ -148,3 +141,10 @@
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:gemini", "rotta": "riserva", "provider": "gemini", "modello": "gemini-3.1-flash-lite", "ms": 1495, "tentativi": 1, "risparmio_car": 10460, "quando": "2026-12-28 05:28:22"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:gemini", "rotta": "riserva", "provider": "gemini", "modello": "gemini-3.1-flash-lite", "ms": 2035, "tentativi": 1, "risparmio_car": 10460, "quando": "2026-12-28 05:28:38"}
 {"tipo": "fallita", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-28 05:28:45"}
+{"tipo": "igiene", "provider": "nvidia", "modello": "qwen/qwen4-35b-a3b", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-28 05:37:24"}
+{"tipo": "fallita", "agente": "cervello-2de5c12e398bc6e0", "politica": "pin:nvidia", "rotta": "riserva", "quando": "2026-12-28 05:37:24"}
+{"tipo": "fallita", "agente": "cervello-2de5c12e398bc6e0", "politica": "pin:bazaarlink", "rotta": "riserva", "quando": "2026-12-28 05:37:26"}
+{"tipo": "errore-riserva", "provider": "orcarouter", "modello": "orcarouter/free", "errore": "quota", "codice": 402, "tentativo": 1, "nota": "{\"error\":{\"code\":\"free_quota_exhausted\",\"message\":\"your orcarouter/free allowance is used up — top up your balance and call a specific model with wallet billing to keep going https://www.orcarouter.ai/console/billing?ref=err_free_used#add-c", "quando": "2026-12-28 05:37:26"}
+{"tipo": "fallita", "agente": "cervello-2de5c12e398bc6e0", "politica": "pin:orcarouter", "rotta": "riserva", "quando": "2026-12-28 05:37:26"}
+{"tipo": "richiesta", "agente": "cervello-2de5c12e398bc6e0", "politica": "pin:groq", "rotta": "riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "ms": 449, "tentativi": 1, "quando": "2026-12-28 05:37:38"}
+{"tipo": "richiesta", "agente": "cervello-2de5c12e398bc6e0", "politica": "pin:cohere", "rotta": "riserva", "provider": "cohere", "modello": "command-r-plus-08-2024", "ms": 451, "tentativi": 1, "quando": "2026-12-28 05:37:39"}
