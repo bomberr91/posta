@@ -1,10 +1,3 @@
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 03:02:17"}
-{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 03:02:17"}
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 03:02:28"}
-{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "gruppo:code", "rotta": "riserva", "quando": "2026-12-28 03:02:28"}
-{"tipo": "errore-riserva", "provider": "clod", "modello": "Trinity Mini", "errore": "chiave", "codice": 401, "tentativo": 1, "quando": "2026-12-28 03:08:58"}
-{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "pin:clod", "rotta": "riserva", "quando": "2026-12-28 03:08:58"}
-{"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "pin:clod", "rotta": "riserva", "quando": "2026-12-28 03:09:01"}
 {"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "pin:clod", "rotta": "riserva", "quando": "2026-12-28 03:09:06"}
 {"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "pin:clod", "rotta": "riserva", "quando": "2026-12-28 03:09:16"}
 {"tipo": "errore-riserva", "provider": "cohere", "modello": "command-r-plus-08-2024", "errore": "altro", "codice": 400, "tentativo": 1, "quando": "2026-12-28 03:09:48"}
@@ -148,3 +141,10 @@
 {"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "provider": "gemini", "modello": "gemini-3.1-flash-lite", "ms": 487, "tentativi": 1, "quando": "2026-12-28 14:38:19"}
 {"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "provider": "gemini", "modello": "gemini-3.1-flash-lite", "ms": 1338, "tentativi": 1, "quando": "2026-12-28 14:38:21"}
 {"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-28 14:38:22"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-28 14:38:23"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-28 14:38:24"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-28 14:38:25"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-28 14:38:26"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-28 14:38:27"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-28 14:38:28"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-28 14:38:29"}
