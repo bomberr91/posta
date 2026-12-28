@@ -1,13 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:40"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:41"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:41"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:42"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:42"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:43"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:44"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:44"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 2, "quando": "2026-11-04 14:43:45"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:45"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:46"}
 {"tipo": "richiesta", "agente": "cervello-bab8b59dd620090c", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7536, "quando": "2026-11-04 14:43:56"}
 {"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13613, "quando": "2026-11-04 14:45:05"}
@@ -148,3 +138,13 @@
 {"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-28 01:07:11"}
 {"tipo": "errore-riserva", "provider": "pollinations", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 2, "quando": "2026-12-28 01:07:12"}
 {"tipo": "fallita", "agente": "ses_d61032dedffd9EyKKKfY7yQyKl", "politica": "extra", "rotta": "nessuna", "quando": "2026-12-28 01:07:12"}
+{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:groq", "rotta": "riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "ms": 270, "tentativi": 1, "quando": "2026-12-28 01:10:12"}
+{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:mistral", "rotta": "riserva", "provider": "mistral", "modello": "ministral-8b-latest", "ms": 522, "tentativi": 1, "quando": "2026-12-28 01:10:57"}
+{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:cohere", "rotta": "riserva", "provider": "cohere", "modello": "command-r-plus-08-2024", "ms": 792, "tentativi": 1, "quando": "2026-12-28 01:10:58"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:openrouter", "rotta": "riserva", "quando": "2026-12-28 01:10:59"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:nvidia", "rotta": "riserva", "quando": "2026-12-28 01:10:59"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:ghmodels", "rotta": "riserva", "quando": "2026-12-28 01:10:59"}
+{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:pollinations", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 206, "tentativi": 1, "quando": "2026-12-28 01:11:00"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:agentrouter", "rotta": "riserva", "quando": "2026-12-28 01:11:00"}
+{"tipo": "errore-riserva", "provider": "opencode", "modello": "glm-5.3-flash-free", "errore": "altro", "codice": 400, "tentativo": 1, "quando": "2026-12-28 01:11:00"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:opencode", "rotta": "riserva", "quando": "2026-12-28 01:11:00"}
