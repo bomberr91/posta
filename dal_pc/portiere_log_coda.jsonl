@@ -1,8 +1,3 @@
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 12378, "quando": "2026-11-14 00:02:51"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 9474, "quando": "2026-11-14 00:03:02"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8410, "quando": "2026-11-14 00:03:11"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13813, "quando": "2026-11-14 00:03:26"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8051, "quando": "2026-11-14 00:03:36"}
 {"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8317, "quando": "2026-11-14 00:03:45"}
 {"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 49131, "quando": "2026-11-14 00:04:35"}
 {"tipo": "errore-riserva", "provider": "dreamprompting", "modello": "google/gemini-3.1-flash-lite", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-11-14 01:59:06"}
@@ -148,3 +143,8 @@
 {"tipo": "cache", "agente": "cervello-fc80c19f3f342ce9", "rotta": "cache", "ms": 0, "quando": "2026-12-28 01:52:35"}
 {"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-28 01:56:12"}
 {"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:agentrouter", "rotta": "riserva", "quando": "2026-12-28 01:56:24"}
+{"tipo": "errore-riserva", "provider": "aion", "modello": "aion-labs/aion-3.5", "errore": "chiave", "codice": 403, "tentativo": 1, "quando": "2026-12-28 02:00:20"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:aion", "rotta": "riserva", "quando": "2026-12-28 02:00:20"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:bazaarlink", "rotta": "riserva", "quando": "2026-12-28 02:00:24"}
+{"tipo": "errore-riserva", "provider": "orcarouter", "modello": "orcarouter/free", "errore": "quota", "codice": 402, "tentativo": 1, "quando": "2026-12-28 02:00:25"}
+{"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:orcarouter", "rotta": "riserva", "quando": "2026-12-28 02:00:25"}
