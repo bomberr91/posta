@@ -1,6 +1,3 @@
-{"tipo": "richiesta", "agente": "cervello-bab8b59dd620090c", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 1869, "quando": "2026-11-04 15:35:41"}
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 55200, "quando": "2026-11-04 15:36:19"}
-{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 43226, "quando": "2026-11-04 15:36:26"}
 {"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7468, "quando": "2026-11-04 15:36:35"}
 {"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "tokenharbor", "modello": "deepseek-v4-flash:free", "ms": 91883, "tentativi": 1, "risparmio_car": 38957, "quando": "2026-11-04 15:37:55"}
 {"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "tokenharbor", "modello": "deepseek-v4-flash:free", "ms": 48626, "tentativi": 1, "risparmio_car": 38957, "quando": "2026-11-04 15:38:47"}
@@ -148,3 +145,6 @@
 {"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.8-flash", "errore": "passeggero", "codice": 503, "tentativo": 2, "nota": "[{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]", "quando": "2026-12-29 19:23:01"}
 {"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.7-flash", "errore": "quota", "codice": 429, "tentativo": 3, "nota": "[{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current", "quando": "2026-12-29 19:23:03"}
 {"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.6-flash", "errore": "timeout", "tentativo": 4, "quando": "2026-12-29 19:24:03"}
+{"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.5-flash", "errore": "timeout", "tentativo": 5, "quando": "2026-12-29 19:25:04"}
+{"tipo": "fallita", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-29 19:25:04"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:gemini", "rotta": "riserva", "provider": "gemini", "modello": "gemini-3.5-flash-lite", "ms": 3748, "tentativi": 1, "risparmio_car": 10460, "quando": "2026-12-29 19:25:10"}
