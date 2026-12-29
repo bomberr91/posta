@@ -1,9 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:42"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:43"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:44"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:44"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 2, "quando": "2026-11-04 14:43:45"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:45"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:46"}
 {"tipo": "richiesta", "agente": "cervello-bab8b59dd620090c", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7536, "quando": "2026-11-04 14:43:56"}
 {"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13613, "quando": "2026-11-04 14:45:05"}
@@ -148,3 +142,9 @@
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:gemini", "rotta": "riserva", "provider": "gemini", "modello": "gemini-3.5-flash-lite", "ms": 7647, "tentativi": 1, "risparmio_car": 10460, "quando": "2026-12-29 16:33:26"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:gemini", "rotta": "riserva", "provider": "gemini", "modello": "gemini-3.5-flash-lite", "ms": 8057, "tentativi": 1, "risparmio_car": 10460, "quando": "2026-12-29 16:33:38"}
 {"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.5-flash-lite", "errore": "quota", "codice": 429, "tentativo": 1, "nota": "[{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current", "quando": "2026-12-29 16:34:16"}
+{"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.8-flash", "errore": "timeout", "tentativo": 2, "quando": "2026-12-29 16:35:17"}
+{"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.7-flash", "errore": "passeggero", "codice": 503, "tentativo": 3, "nota": "[{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]", "quando": "2026-12-29 16:35:19"}
+{"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.6-flash", "errore": "passeggero", "codice": 503, "tentativo": 4, "nota": "[{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n]", "quando": "2026-12-29 16:35:21"}
+{"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.5-flash", "errore": "quota", "codice": 429, "tentativo": 5, "nota": "[{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current", "quando": "2026-12-29 16:35:23"}
+{"tipo": "fallita", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:gemini", "rotta": "riserva", "quando": "2026-12-29 16:35:23"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:gemini", "rotta": "riserva", "provider": "gemini", "modello": "gemini-3.5-flash-lite", "ms": 3632, "tentativi": 1, "risparmio_car": 10460, "quando": "2026-12-29 16:35:29"}
