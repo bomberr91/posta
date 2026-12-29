@@ -1,4 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:14"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:15"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:15"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:16"}
@@ -148,3 +147,4 @@
 {"tipo": "igiene", "provider": "ghmodels", "modello": "mistral-ai/Ministral-3B", "nota": "risposta oltre il tetto di lettura, niente ritento", "quando": "2026-12-29 14:38:52"}
 {"tipo": "fallita", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:ghmodels", "rotta": "riserva", "quando": "2026-12-29 14:38:52"}
 {"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:groq", "rotta": "riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "ms": 1134, "tentativi": 1, "quando": "2026-12-29 14:54:00"}
+{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-29 15:02:44"}
