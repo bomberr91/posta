@@ -1,6 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:05"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:05"}
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:06"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:08"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:09"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:09"}
@@ -148,3 +145,6 @@
 {"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "provider": "gemini", "modello": "gemini-3.5-flash-lite", "ms": 649, "tentativi": 1, "quando": "2026-12-29 11:57:22"}
 {"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:bazaarlink", "rotta": "riserva", "provider": "bazaarlink", "modello": "auto:free", "ms": 3737, "tentativi": 1, "quando": "2026-12-29 11:57:27"}
 {"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gemini", "rotta": "riserva", "provider": "gemini", "modello": "gemini-3.5-flash-lite", "ms": 761, "tentativi": 1, "quando": "2026-12-29 12:10:31"}
+{"tipo": "hot-reload", "nota": "lista ricaricata: 55 provider", "quando": "2026-12-29 12:10:57"}
+{"tipo": "errore-riserva", "provider": "gtest", "modello": "gemini-bogus-xyz", "errore": "pensionato", "codice": 404, "tentativo": 1, "nota": "[{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"models/gemini-bogus-xyz is not found for API version v1main, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported meth", "quando": "2026-12-29 12:10:58"}
+{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "pin:gtest", "rotta": "riserva", "provider": "gtest", "modello": "gemini-3.1-flash-lite", "ms": 1457, "tentativi": 2, "quando": "2026-12-29 12:10:59"}
