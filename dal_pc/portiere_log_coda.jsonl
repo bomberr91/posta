@@ -1,4 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:15"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:16"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:18"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:18"}
@@ -148,3 +147,4 @@
 {"tipo": "fallita", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:nvidia", "rotta": "riserva", "quando": "2026-12-30 17:09:47"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:nvidia", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 7881, "tentativi": 1, "risparmio_car": 10460, "quando": "2026-12-30 17:09:56"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:nvidia", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 8085, "tentativi": 1, "risparmio_car": 10460, "quando": "2026-12-30 17:12:36"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "pin:nvidia", "rotta": "riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 7680, "tentativi": 1, "risparmio_car": 10460, "quando": "2026-12-30 17:14:18"}
