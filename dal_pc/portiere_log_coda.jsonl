@@ -1,4 +1,3 @@
-{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 24057, "quando": "2026-11-04 15:39:55"}
 {"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 6290, "quando": "2026-11-04 15:44:14"}
 {"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13010, "quando": "2026-11-04 15:44:22"}
 {"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 12896, "quando": "2026-11-04 15:44:38"}
@@ -148,3 +147,4 @@
 {"tipo": "errore-riserva", "provider": "typhoon", "modello": "typhoon-v2.5-30b-a3b-instruct", "errore": "altro", "codice": 422, "tentativo": 4, "quando": "2026-12-31 08:01:39"}
 {"tipo": "fallita", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia", "rotta": "nessuna", "quando": "2026-12-31 08:01:39"}
 {"tipo": "compressione", "nota": "motore: 671023 -> 616277 caratteri (-8%)", "quando": "2026-12-31 08:01:44"}
+{"tipo": "compressione", "nota": "motore: 671051 -> 616336 caratteri (-8%)", "quando": "2026-12-31 08:02:41"}
