@@ -1,7 +1,3 @@
-{"tipo": "compressione", "nota": "motore: 58502 -> 57033 caratteri (-3%)", "quando": "2026-12-31 11:55:28"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2231, "quando": "2026-12-31 11:55:30"}
-{"tipo": "compressione", "nota": "motore: 70220 -> 68751 caratteri (-2%)", "quando": "2026-12-31 11:55:34"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 4715, "quando": "2026-12-31 11:55:39"}
 {"tipo": "cache", "agente": "cervello-fc80c19f3f342ce9", "rotta": "cache", "ms": 0, "quando": "2026-12-31 11:55:41"}
 {"tipo": "compressione", "nota": "motore: 70736 -> 69267 caratteri (-2%)", "quando": "2026-12-31 11:55:43"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2999, "quando": "2026-12-31 11:55:45"}
@@ -148,3 +144,7 @@
 {"tipo": "compressione", "nota": "motore: 83252 -> 81054 caratteri (-3%)", "quando": "2026-12-31 12:11:06"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2667, "quando": "2026-12-31 12:11:09"}
 {"tipo": "compressione", "nota": "motore: 107042 -> 104844 caratteri (-2%)", "quando": "2026-12-31 12:11:11"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 5314, "quando": "2026-12-31 12:11:16"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2760, "quando": "2026-12-31 12:11:20"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2362, "quando": "2026-12-31 12:11:24"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 7820, "quando": "2026-12-31 12:11:33"}
