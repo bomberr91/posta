@@ -1,4 +1,4 @@
-# 🛡️ Sentinella delle chiavi — 31/12/2026 07:38
+# 🛡️ Sentinella delle chiavi — 31/12/2026 13:39
 
 ## 1. Catalogo freellmapi
 ```
@@ -8,34 +8,34 @@ scritto: /home/agenti/posta/lavori/catalogo_freellmapi.json
 
 ## 2. Appello (solo i problemi)
 ```
-  [33m◐[0m Api.Airforce         3208 ms  limite o credito finito adesso
-  [31m✗[0m BlazeAPI              873 ms  {"error":{"message":"Free models need a verified Google account. Link yours in one click (
-  [31m✗[0m CLōD                2400 ms  chiave rifiutata
-  [33m◐[0m DreamPrompting        820 ms  limite o credito finito adesso
-  [33m◐[0m Google AI Studio     1279 ms  limite o credito finito adesso
-  [32m✓[0m Gizmo                4161 ms  ha risposto davvero (nvidia/nemotron-3.5-lightning:free)
-  [33m◐[0m Inferbase            1331 ms  limite o credito finito adesso
-  [31m✗[0m LLM7                  896 ms  {"error":{"message":"Model 'DeepSeek-V4-Flash-0731' is currently unavailable.","type":"inv
-  [33m◐[0m LLMTR                2104 ms  limite o credito finito adesso
-  [31m✗[0m Logfare               573 ms  non raggiungibile
-  [33m◐[0m Lucidity             2233 ms  limite o credito finito adesso
-  [33m◐[0m Nscale               1254 ms  limite o credito finito adesso
-  [31m✗[0m NVIDIA              91939 ms  non raggiungibile
-  [33m◐[0m OpenCode Zen         2173 ms  limite o credito finito adesso
-  [33m◐[0m OrcaRouter           1843 ms  limite o credito finito adesso
+  [32m✓[0m CLōD                1786 ms  ha risposto davvero (Gemma 4 31B IT)
+  [33m◐[0m DreamPrompting       1382 ms  limite o credito finito adesso
+  [33m◐[0m Google AI Studio    41156 ms  limite o credito finito adesso
+  [31m✗[0m GitHub Models        2008 ms  OK
+  [33m◐[0m Inferbase            1177 ms  limite o credito finito adesso
+  [31m✗[0m LLM7                  679 ms  {"error":{"message":"Model 'DeepSeek-V4-Flash-0731' is currently unavailable.","type":"inv
+  [33m◐[0m LLMTR                 862 ms  limite o credito finito adesso
+  [31m✗[0m Logfare               592 ms  non raggiungibile
+  [33m◐[0m Lucidity             1678 ms  limite o credito finito adesso
+  [33m◐[0m Nscale                920 ms  limite o credito finito adesso
+  [33m◐[0m OpenCode Zen          848 ms  limite o credito finito adesso
+  [33m◐[0m OrcaRouter            763 ms  limite o credito finito adesso
+  [32m✓[0m Plugsky              3626 ms  ha risposto davvero (plugsky-micro)
   [33m—[0m Qdrant Cloud       nessuna chiave nel portachiavi
-  [31m✗[0m Router9              2783 ms  {"error":{"code":"model_requires_upgrade","message":"Model \"deepseek/deepseek-v4-flash\" 
-  [33m◐[0m Sail                 1539 ms  limite o credito finito adesso
-  [31m✗[0m SimpleLLM             999 ms  {"error":{"message":"Modell nicht gefunden oder nicht aktiviert","type":"error","code":"mo
-  [32m✓[0m Typhoon             42716 ms  ha risposto davvero (typhoon-v2.5-30b-a3b-instruct)
-  [31m✗[0m UnoRouter            2143 ms  {"error":{"code":"model_not_found","message":"Model \"qwen/qwen3.8-27b\" is not offered he
-  [31m✗[0m xKiro                 809 ms  chiave rifiutata
+  [32m✓[0m Requesty             1185 ms  ha risposto davvero (nvidia/nemotron-3-ultra-550b-a55b)
+  [31m✗[0m Router9              1611 ms  {"error":{"code":"model_requires_upgrade","message":"Model \"deepseek/deepseek-v4-flash\" 
+  [33m◐[0m Sail                 1454 ms  limite o credito finito adesso
+  [31m✗[0m SimpleLLM             722 ms  {"error":{"message":"Modell nicht gefunden oder nicht aktiviert","type":"error","code":"mo
+  [33m◐[0m Speka                1119 ms  limite o credito finito adesso
+  [31m✗[0m Token Harbor         1110 ms  {"error":{"message":"Please confirm free-model data sharing in your dashboard to keep usin
+  [31m✗[0m UnoRouter            1231 ms  {"error":{"code":"model_not_found","message":"Model \"qwen/qwen3.8-27b\" is not offered he
+  [31m✗[0m xKiro                 790 ms  chiave rifiutata
 
   Rapporto: /home/agenti/posta/dal_pc/appello_chiavi.md
   Riserva pronta: /home/agenti/.posta_appello.json
 ```
 
-riserva ora: 10 su 61 provider
+riserva ora: 24 su 61 provider
 
 ## 3. NavyAI (sentinella dedicata)
 ```
