@@ -1,6 +1,3 @@
-{"tipo": "compressione", "nota": "motore: 142268 -> 85529 caratteri (-40%)", "quando": "2026-12-31 14:58:54"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3467, "quando": "2026-12-31 14:58:58"}
-{"tipo": "compressione", "nota": "motore: 142326 -> 85587 caratteri (-40%)", "quando": "2026-12-31 14:59:00"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2629, "quando": "2026-12-31 14:59:02"}
 {"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-31 14:59:06"}
 {"tipo": "compressione", "nota": "motore: 142353 -> 85614 caratteri (-40%)", "quando": "2026-12-31 14:59:07"}
@@ -148,3 +145,6 @@
 {"tipo": "richiesta", "agente": "ses_d3381c6a1ffe8Y0zT64HD8t9z0", "politica": "auto", "rotta": "riserva", "provider": "mistral", "modello": "ministral-14b-latest", "ms": 666, "tentativi": 1, "risparmio_car": 10244, "quando": "2026-12-31 15:25:58"}
 {"tipo": "richiesta", "agente": "ses_d33818425ffegirBcRMQOrOAas", "politica": "qwen/qwen3.8-27b", "rotta": "motore", "modello": "qwen/qwen3.8-27b", "ms": 920, "quando": "2026-12-31 15:26:15"}
 {"tipo": "richiesta", "agente": "ses_d33818425ffegirBcRMQOrOAas", "politica": "qwen/qwen3.8-27b", "rotta": "motore", "modello": "qwen/qwen3.8-27b", "ms": 1304, "quando": "2026-12-31 15:26:15"}
+{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-31 15:35:53"}
+{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "cohere", "modello": "command-a-plus-05-2026", "ms": 648, "tentativi": 1, "quando": "2026-12-31 15:35:54"}
+{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "cohere", "modello": "command-a-plus-05-2026", "ms": 524, "tentativi": 1, "quando": "2026-12-31 15:35:54"}
