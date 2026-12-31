@@ -1,8 +1,3 @@
-{"tipo": "cache", "agente": "cervello-fc80c19f3f342ce9", "rotta": "cache", "ms": 0, "quando": "2026-12-31 11:55:41"}
-{"tipo": "compressione", "nota": "motore: 70736 -> 69267 caratteri (-2%)", "quando": "2026-12-31 11:55:43"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2999, "quando": "2026-12-31 11:55:45"}
-{"tipo": "cache", "agente": "cervello-fc80c19f3f342ce9", "rotta": "cache", "ms": 0, "quando": "2026-12-31 11:55:48"}
-{"tipo": "compressione", "nota": "motore: 71252 -> 69783 caratteri (-2%)", "quando": "2026-12-31 11:55:49"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3984, "quando": "2026-12-31 11:55:53"}
 {"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "pollinationsfree", "modello": "openai-fast", "ms": 6705, "tentativi": 2, "quando": "2026-12-31 11:56:02"}
 {"tipo": "compressione", "nota": "motore: 72068 -> 70599 caratteri (-2%)", "quando": "2026-12-31 11:56:04"}
@@ -148,3 +143,8 @@
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2760, "quando": "2026-12-31 12:11:20"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2362, "quando": "2026-12-31 12:11:24"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 7820, "quando": "2026-12-31 12:11:33"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2970, "quando": "2026-12-31 12:13:05"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 14733, "quando": "2026-12-31 12:13:25"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 5144, "quando": "2026-12-31 12:13:32"}
+{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "qwen/qwen3.8-27b", "rotta": "motore", "modello": "qwen/qwen3.8-27b", "ms": 307, "quando": "2026-12-31 12:13:36"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 9458, "quando": "2026-12-31 12:13:37"}
