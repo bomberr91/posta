@@ -2215,6 +2215,17 @@ class H(BaseHTTPRequestHandler):
         if politica.startswith("cervello/"):
             politica = politica[len("cervello/"):]
 
+        # I modelli di "cervello-new" usano il pid del provider come nome
+        # (es. "nvidia"). OmniRoute vuole "provider/modello" e la riserva si
+        # aggancia al modello pieno: qui il pid nudo diventa il modello di
+        # partenza del provider (es. "nvidia" -> "nvidia/nemotron-3-ultra-550b-a55b").
+        if politica in BASE and politica not in POLITICHE and politica not in GRUPPI:
+            modello_pieno = (BASE[politica][1] or "").strip()
+            if modello_pieno and modello_pieno.lower() not in ("auto", "free", "—", "-"):
+                payload = dict(payload, model=modello_pieno)
+                modello_chiesto = modello_pieno
+                politica = modello_chiesto.lower()
+
         regola = regola_di(sess)                          # idea 38: regole per agente
         if regola and regola.get("politiche") and politica and \
                 politica in POLITICHE and politica not in regola["politiche"]:
