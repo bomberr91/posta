@@ -1,4 +1,3 @@
-{"tipo": "cache", "agente": "cervello-fc80c19f3f342ce9", "rotta": "cache", "ms": 0, "quando": "2026-12-31 12:14:20"}
 {"tipo": "bloccato", "agente": "cervello-fc80c19f3f342ce9", "modello": "gpt-4o", "rotta": "guardia", "quando": "2026-12-31 12:14:20"}
 {"tipo": "cache", "agente": "cervello-fc80c19f3f342ce9", "rotta": "cache", "ms": 0, "quando": "2026-12-31 12:14:20"}
 {"tipo": "igiene", "agente": "cervello-fc80c19f3f342ce9", "rotta": "motore", "nota": "ragionatore senza budget, niente seconda generazione", "quando": "2026-12-31 12:14:20"}
@@ -148,3 +147,4 @@
 {"tipo": "tetto-agente", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "rotta": "fermato", "quando": "2026-12-31 12:34:25"}
 {"tipo": "tetto-agente", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "rotta": "fermato", "quando": "2026-12-31 12:34:34"}
 {"tipo": "tetto-agente", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "rotta": "fermato", "quando": "2026-12-31 12:34:46"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 7667, "quando": "2026-12-31 12:48:02"}
