@@ -1418,6 +1418,13 @@ def riserva(payload, politica="auto", sessione="", comprimi=True):
                 ordine.insert(0, v)
                 pin = True
                 break
+        if not pin:                                       # provider scelto per nome/modello dalla lista
+            for gpid, (_, gmod) in BASE.items():          # pin diretto, anche se l'appello veloce
+                if chiesto in (gpid.lower(), (gmod or "").strip().lower()):
+                    ordine.insert(0, {"id": gpid, "nome": ETICHETTE.get(gpid, gpid),
+                                      "modello": gmod or chiesto, "ms": 9999})
+                    pin = True
+                    break
         if not pin:                                       # idee 36+55: pesca nel catalogo
             for gpid in chi_ha_modello(chiesto):
                 v = {"id": gpid, "nome": ETICHETTE.get(gpid, gpid),
@@ -2216,12 +2223,12 @@ class H(BaseHTTPRequestHandler):
             politica = politica[len("cervello/"):]
 
         # I modelli di "cervello-new" usano il pid del provider come nome
-        # (es. "nvidia"). OmniRoute vuole "provider/modello" e la riserva si
-        # aggancia al modello pieno: qui il pid nudo diventa il modello di
-        # partenza del provider (es. "nvidia" -> "nvidia/nemotron-3-ultra-550b-a55b").
+        # (es. "nvidia"). Se il modello di partenza comincia col pid
+        # ("nvidia/..."): OmniRoute lo vuole nella forma "provider/modello".
+        # Gli altri pid restano nudi e la riserva li aggancia per id.
         if politica in BASE and politica not in POLITICHE and politica not in GRUPPI:
             modello_pieno = (BASE[politica][1] or "").strip()
-            if modello_pieno and modello_pieno.lower() not in ("auto", "free", "—", "-"):
+            if modello_pieno and modello_pieno.lower().startswith(politica + "/"):
                 payload = dict(payload, model=modello_pieno)
                 modello_chiesto = modello_pieno
                 politica = modello_chiesto.lower()
