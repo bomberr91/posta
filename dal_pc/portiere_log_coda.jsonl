@@ -1,4 +1,3 @@
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 4933, "quando": "2026-12-31 15:01:29"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 14350, "quando": "2026-12-31 15:01:49"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 4690, "quando": "2026-12-31 15:10:04"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 1853, "quando": "2026-12-31 15:10:08"}
@@ -148,3 +147,4 @@
 {"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 4, "quando": "2026-12-31 15:57:51"}
 {"tipo": "errore-riserva", "provider": "requesty", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "errore": "breve", "codice": 429, "tentativo": 5, "quando": "2026-12-31 15:57:52"}
 {"tipo": "fallita", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "deepseek/deepseek-v4.1-flash-1214-free", "rotta": "nessuna", "quando": "2026-12-31 15:57:52"}
+{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "auto", "rotta": "riserva", "provider": "electronhub", "modello": "qwen3.8-flash", "ms": 25181, "tentativi": 1, "risparmio_car": 10244, "quando": "2026-12-31 15:58:19"}
