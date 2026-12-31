@@ -1,7 +1,3 @@
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2054, "quando": "2026-12-31 14:57:52"}
-{"tipo": "compressione", "nota": "motore: 138744 -> 82005 caratteri (-41%)", "quando": "2026-12-31 14:57:57"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 5975, "quando": "2026-12-31 14:58:02"}
-{"tipo": "compressione", "nota": "motore: 138993 -> 82254 caratteri (-41%)", "quando": "2026-12-31 14:58:04"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2894, "quando": "2026-12-31 14:58:06"}
 {"tipo": "compressione", "nota": "motore: 139042 -> 82303 caratteri (-41%)", "quando": "2026-12-31 14:58:09"}
 {"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2458, "quando": "2026-12-31 14:58:11"}
@@ -148,3 +144,7 @@
 {"tipo": "fallita", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "gemini", "rotta": "nessuna", "quando": "2026-12-31 15:21:32"}
 {"tipo": "compressione", "nota": "motore: 91685 -> 90590 caratteri (-1%)", "quando": "2026-12-31 15:21:34"}
 {"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-31 15:21:39"}
+{"tipo": "compressione", "nota": "motore: 91756 -> 90661 caratteri (-1%)", "quando": "2026-12-31 15:22:13"}
+{"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.8-flash", "errore": "quota", "codice": 429, "tentativo": 1, "quando": "2026-12-31 15:22:18"}
+{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 2, "quando": "2026-12-31 15:22:19"}
+{"tipo": "igiene", "provider": "cloudflare", "modello": "@cf/qwen/qwen3.8-27b", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-31 15:22:19"}
