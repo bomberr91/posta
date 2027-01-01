@@ -1,150 +1,150 @@
-{"tipo": "compressione", "nota": "motore: 80305 -> 79210 caratteri (-1%)", "quando": "2026-12-31 15:13:55"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3548, "quando": "2026-12-31 15:13:58"}
-{"tipo": "compressione", "nota": "motore: 80794 -> 79699 caratteri (-1%)", "quando": "2026-12-31 15:14:07"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2895, "quando": "2026-12-31 15:14:10"}
-{"tipo": "compressione", "nota": "motore: 80818 -> 79723 caratteri (-1%)", "quando": "2026-12-31 15:14:14"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2078, "quando": "2026-12-31 15:14:16"}
-{"tipo": "compressione", "nota": "motore: 82604 -> 81509 caratteri (-1%)", "quando": "2026-12-31 15:14:20"}
-{"tipo": "compressione", "nota": "motore: 84204 -> 83109 caratteri (-1%)", "quando": "2026-12-31 15:14:20"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3598, "quando": "2026-12-31 15:14:23"}
-{"tipo": "compressione", "nota": "motore: 82628 -> 81533 caratteri (-1%)", "quando": "2026-12-31 15:14:29"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 12177, "quando": "2026-12-31 15:14:32"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3810, "quando": "2026-12-31 15:14:32"}
-{"tipo": "compressione", "nota": "motore: 83194 -> 82099 caratteri (-1%)", "quando": "2026-12-31 15:14:40"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3305, "quando": "2026-12-31 15:14:43"}
-{"tipo": "compressione", "nota": "motore: 87281 -> 86186 caratteri (-1%)", "quando": "2026-12-31 15:14:45"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 10009, "quando": "2026-12-31 15:14:54"}
-{"tipo": "compressione", "nota": "motore: 87351 -> 86256 caratteri (-1%)", "quando": "2026-12-31 15:14:56"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2160, "quando": "2026-12-31 15:14:58"}
-{"tipo": "compressione", "nota": "motore: 87863 -> 86768 caratteri (-1%)", "quando": "2026-12-31 15:15:05"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 9184, "quando": "2026-12-31 15:15:14"}
-{"tipo": "compressione", "nota": "motore: 87933 -> 86838 caratteri (-1%)", "quando": "2026-12-31 15:15:16"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2433, "quando": "2026-12-31 15:15:18"}
-{"tipo": "compressione", "nota": "motore: 88445 -> 87350 caratteri (-1%)", "quando": "2026-12-31 15:15:26"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3264, "quando": "2026-12-31 15:15:29"}
-{"tipo": "compressione", "nota": "motore: 88532 -> 87437 caratteri (-1%)", "quando": "2026-12-31 15:15:33"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 4075, "quando": "2026-12-31 15:15:37"}
-{"tipo": "compressione", "nota": "motore: 88539 -> 87444 caratteri (-1%)", "quando": "2026-12-31 15:15:42"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2151, "quando": "2026-12-31 15:15:44"}
-{"tipo": "compressione", "nota": "motore: 88823 -> 87728 caratteri (-1%)", "quando": "2026-12-31 15:15:48"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3889, "quando": "2026-12-31 15:15:52"}
-{"tipo": "compressione", "nota": "motore: 89335 -> 88240 caratteri (-1%)", "quando": "2026-12-31 15:16:00"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 6514, "quando": "2026-12-31 15:16:07"}
-{"tipo": "compressione", "nota": "motore: 89839 -> 88744 caratteri (-1%)", "quando": "2026-12-31 15:16:11"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 11280, "quando": "2026-12-31 15:16:22"}
-{"tipo": "compressione", "nota": "motore: 89909 -> 88814 caratteri (-1%)", "quando": "2026-12-31 15:16:24"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 7034, "quando": "2026-12-31 15:16:31"}
-{"tipo": "compressione", "nota": "motore: 90421 -> 89326 caratteri (-1%)", "quando": "2026-12-31 15:16:37"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 8268, "quando": "2026-12-31 15:16:45"}
-{"tipo": "compressione", "nota": "motore: 90491 -> 89396 caratteri (-1%)", "quando": "2026-12-31 15:16:48"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2021, "quando": "2026-12-31 15:16:50"}
-{"tipo": "compressione", "nota": "motore: 91003 -> 89908 caratteri (-1%)", "quando": "2026-12-31 15:16:58"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2530, "quando": "2026-12-31 15:17:00"}
-{"tipo": "compressione", "nota": "motore: 91515 -> 90420 caratteri (-1%)", "quando": "2026-12-31 15:17:15"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3283, "quando": "2026-12-31 15:17:18"}
-{"tipo": "compressione", "nota": "motore: 91685 -> 90590 caratteri (-1%)", "quando": "2026-12-31 15:18:50"}
-{"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.8-flash", "errore": "timeout", "tentativo": 1, "quando": "2026-12-31 15:19:55"}
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 2, "quando": "2026-12-31 15:19:55"}
-{"tipo": "igiene", "provider": "cloudflare", "modello": "@cf/qwen/qwen3.8-27b", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-31 15:20:30"}
-{"tipo": "errore-riserva", "provider": "electronhub", "modello": "qwen3.8-flash", "errore": "timeout", "tentativo": 4, "quando": "2026-12-31 15:21:31"}
-{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 5, "quando": "2026-12-31 15:21:32"}
-{"tipo": "fallita", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "gemini", "rotta": "nessuna", "quando": "2026-12-31 15:21:32"}
-{"tipo": "compressione", "nota": "motore: 91685 -> 90590 caratteri (-1%)", "quando": "2026-12-31 15:21:34"}
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-31 15:21:39"}
-{"tipo": "compressione", "nota": "motore: 91756 -> 90661 caratteri (-1%)", "quando": "2026-12-31 15:22:13"}
-{"tipo": "errore-riserva", "provider": "gemini", "modello": "gemini-3.8-flash", "errore": "quota", "codice": 429, "tentativo": 1, "quando": "2026-12-31 15:22:18"}
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 2, "quando": "2026-12-31 15:22:19"}
-{"tipo": "igiene", "provider": "cloudflare", "modello": "@cf/qwen/qwen3.8-27b", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-31 15:22:19"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "auto", "rotta": "riserva", "provider": "electronhub", "modello": "qwen3.8-flash", "ms": 68812, "tentativi": 3, "risparmio_car": 10244, "quando": "2026-12-31 15:22:43"}
-{"tipo": "igiene", "provider": "cloudflare", "modello": "@cf/qwen/qwen3.8-27b", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-31 15:22:50"}
-{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 4, "quando": "2026-12-31 15:22:50"}
-{"tipo": "errore-riserva", "provider": "requesty", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "errore": "breve", "codice": 429, "tentativo": 5, "quando": "2026-12-31 15:22:51"}
-{"tipo": "fallita", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "gemini", "rotta": "nessuna", "quando": "2026-12-31 15:22:51"}
-{"tipo": "compressione", "nota": "motore: 91756 -> 90661 caratteri (-1%)", "quando": "2026-12-31 15:22:53"}
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-31 15:22:57"}
-{"tipo": "igiene", "provider": "cloudflare", "modello": "@cf/qwen/qwen3.8-27b", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-31 15:23:29"}
-{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 3, "quando": "2026-12-31 15:23:30"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "auto", "rotta": "riserva", "provider": "mistral", "modello": "mistral-code-latest", "ms": 40115, "tentativi": 4, "risparmio_car": 10244, "quando": "2026-12-31 15:23:33"}
-{"tipo": "richiesta", "agente": "ses_d3381c6a1ffe8Y0zT64HD8t9z0", "politica": "auto", "rotta": "riserva", "provider": "mistral", "modello": "ministral-14b-latest", "ms": 581, "tentativi": 1, "quando": "2026-12-31 15:25:58"}
-{"tipo": "richiesta", "agente": "ses_d3381c6a1ffe8Y0zT64HD8t9z0", "politica": "auto", "rotta": "riserva", "provider": "mistral", "modello": "ministral-14b-latest", "ms": 666, "tentativi": 1, "risparmio_car": 10244, "quando": "2026-12-31 15:25:58"}
-{"tipo": "richiesta", "agente": "ses_d33818425ffegirBcRMQOrOAas", "politica": "qwen/qwen3.8-27b", "rotta": "motore", "modello": "qwen/qwen3.8-27b", "ms": 920, "quando": "2026-12-31 15:26:15"}
-{"tipo": "richiesta", "agente": "ses_d33818425ffegirBcRMQOrOAas", "politica": "qwen/qwen3.8-27b", "rotta": "motore", "modello": "qwen/qwen3.8-27b", "ms": 1304, "quando": "2026-12-31 15:26:15"}
-{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-31 15:35:53"}
-{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "cohere", "modello": "command-a-plus-05-2026", "ms": 648, "tentativi": 1, "quando": "2026-12-31 15:35:54"}
-{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "cohere", "modello": "command-a-plus-05-2026", "ms": 524, "tentativi": 1, "quando": "2026-12-31 15:35:54"}
-{"tipo": "cache", "agente": "cervello-fc80c19f3f342ce9", "rotta": "cache", "ms": 0, "quando": "2026-12-31 15:36:23"}
-{"tipo": "cache", "agente": "cervello-fc80c19f3f342ce9", "rotta": "cache", "ms": 0, "quando": "2026-12-31 15:36:23"}
-{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "cohere", "modello": "command-a-plus-05-2026", "ms": 532, "tentativi": 1, "quando": "2026-12-31 15:38:26"}
-{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "cohere", "modello": "command-a-plus-05-2026", "ms": 874, "tentativi": 1, "quando": "2026-12-31 15:38:28"}
-{"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "cohere", "modello": "command-a-plus-05-2026", "ms": 507, "tentativi": 1, "quando": "2026-12-31 15:40:36"}
-{"tipo": "richiesta", "agente": "test-coppia2-cohere-1", "politica": "auto", "rotta": "riserva", "provider": "cohere", "modello": "command-a-plus-05-2026", "ms": 551, "tentativi": 1, "quando": "2026-12-31 15:41:44"}
-{"tipo": "richiesta", "agente": "test-coppia2-or-1", "politica": "auto", "rotta": "riserva", "provider": "openrouter", "modello": "nvidia/nemotron-3-ultra-550b-a55b:free", "ms": 995, "tentativi": 1, "quando": "2026-12-31 15:41:45"}
-{"tipo": "richiesta", "agente": "ses_d3372d030ffeSsquCpigakHBha", "politica": "auto", "rotta": "riserva", "provider": "openrouter", "modello": "nvidia/nemotron-3-ultra-550b-a55b:free", "ms": 1856, "tentativi": 1, "risparmio_car": 10244, "quando": "2026-12-31 15:42:21"}
-{"tipo": "richiesta", "agente": "ses_d3372d034ffeYcHh3xcwjGRD3u", "politica": "auto", "rotta": "riserva", "provider": "cohere", "modello": "command-a-plus-05-2026", "ms": 3633, "tentativi": 1, "risparmio_car": 10244, "quando": "2026-12-31 15:42:22"}
-{"tipo": "richiesta", "agente": "ses_d3372d030ffeSsquCpigakHBha", "politica": "auto", "rotta": "riserva", "provider": "openrouter", "modello": "nvidia/nemotron-3-ultra-550b-a55b:free", "ms": 3706, "tentativi": 1, "quando": "2026-12-31 15:42:22"}
-{"tipo": "richiesta", "agente": "ses_d3372d034ffeYcHh3xcwjGRD3u", "politica": "auto", "rotta": "riserva", "provider": "cohere", "modello": "command-a-plus-05-2026", "ms": 4282, "tentativi": 1, "quando": "2026-12-31 15:42:23"}
-{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-31 15:48:52"}
-{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-12-31 15:48:57"}
-{"tipo": "richiesta", "agente": "ses_d336cc0feffeaK4133uxtEo7La", "politica": "auto", "rotta": "riserva", "provider": "bazaarlink", "modello": "qwen/qwen3.7-flash:free", "ms": 2717, "tentativi": 1, "risparmio_car": 10244, "quando": "2026-12-31 15:48:59"}
-{"tipo": "richiesta", "agente": "ses_d336cc0feffeaK4133uxtEo7La", "politica": "auto", "rotta": "riserva", "provider": "bazaarlink", "modello": "qwen/qwen3.7-flash:free", "ms": 2903, "tentativi": 1, "quando": "2026-12-31 15:48:59"}
-{"tipo": "richiesta", "agente": "ses_d336cc10affeEAXC0OfMqwkSt6", "politica": "auto", "rotta": "riserva", "provider": "requesty", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3914, "tentativi": 1, "quando": "2026-12-31 15:49:00"}
-{"tipo": "errore-riserva", "provider": "requesty", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "errore": "breve", "codice": 429, "tentativo": 3, "quando": "2026-12-31 15:49:01"}
-{"tipo": "richiesta", "agente": "ses_d336cc10affeEAXC0OfMqwkSt6", "politica": "auto", "rotta": "riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "ms": 5555, "tentativi": 4, "risparmio_car": 10244, "quando": "2026-12-31 15:49:02"}
-{"tipo": "richiesta", "agente": "test-c4-orca-b7726f", "politica": "auto", "rotta": "riserva", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-1214-free", "ms": 964, "tentativi": 1, "quando": "2026-12-31 15:51:15"}
-{"tipo": "richiesta", "agente": "test-c4-route-92aa76", "politica": "auto", "rotta": "riserva", "provider": "routeway", "modello": "gemma-4-26b-a4b-it-chimerax:free", "ms": 3530, "tentativi": 1, "quando": "2026-12-31 15:51:18"}
-{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-12-31 15:51:48"}
-{"tipo": "richiesta", "agente": "ses_d3369ff0affem6j5S84qlNBkpL", "politica": "auto", "rotta": "riserva", "provider": "routeway", "modello": "gemma-4-26b-a4b-it-chimerax:free", "ms": 2127, "tentativi": 1, "risparmio_car": 10244, "quando": "2026-12-31 15:52:01"}
-{"tipo": "richiesta", "agente": "ses_d3369ff0affem6j5S84qlNBkpL", "politica": "auto", "rotta": "riserva", "provider": "routeway", "modello": "gemma-4-26b-a4b-it-chimerax:free", "ms": 2397, "tentativi": 1, "quando": "2026-12-31 15:52:01"}
-{"tipo": "richiesta", "agente": "ses_d3369ff30ffeiBpmSxufnAzv70", "politica": "auto", "rotta": "riserva", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-1214-free", "ms": 1934, "tentativi": 1, "risparmio_car": 10244, "quando": "2026-12-31 15:52:01"}
-{"tipo": "richiesta", "agente": "ses_d3369ff30ffeiBpmSxufnAzv70", "politica": "auto", "rotta": "riserva", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-1214-free", "ms": 2020, "tentativi": 1, "quando": "2026-12-31 15:52:01"}
-{"tipo": "errore-riserva", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-1214-free", "errore": "altro", "codice": 400, "tentativo": 1, "quando": "2026-12-31 15:55:45"}
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "altro", "codice": 400, "tentativo": 2, "quando": "2026-12-31 15:55:46"}
-{"tipo": "igiene", "provider": "cloudflare", "modello": "@cf/qwen/qwen3.8-27b", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-31 15:56:31"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "auto", "rotta": "riserva", "provider": "electronhub", "modello": "qwen3.8-flash", "ms": 65170, "tentativi": 4, "risparmio_car": 10244, "quando": "2026-12-31 15:56:49"}
-{"tipo": "errore-riserva", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-1214-free", "errore": "altro", "codice": 400, "tentativo": 1, "quando": "2026-12-31 15:56:55"}
-{"tipo": "errore-riserva", "provider": "groq", "modello": "qwen/qwen3.8-27b", "errore": "altro", "codice": 400, "tentativo": 2, "quando": "2026-12-31 15:56:56"}
-{"tipo": "igiene", "provider": "cloudflare", "modello": "@cf/qwen/qwen3.8-27b", "nota": "ragionatore senza budget (finish=length), nessun castigo", "quando": "2026-12-31 15:57:50"}
-{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "contesto", "codice": 413, "tentativo": 4, "quando": "2026-12-31 15:57:51"}
-{"tipo": "errore-riserva", "provider": "requesty", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "errore": "breve", "codice": 429, "tentativo": 5, "quando": "2026-12-31 15:57:52"}
-{"tipo": "fallita", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "deepseek/deepseek-v4.1-flash-1214-free", "rotta": "nessuna", "quando": "2026-12-31 15:57:52"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "auto", "rotta": "riserva", "provider": "electronhub", "modello": "qwen3.8-flash", "ms": 25181, "tentativi": 1, "risparmio_car": 10244, "quando": "2026-12-31 15:58:19"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "auto", "rotta": "riserva", "provider": "electronhub", "modello": "qwen3.8-flash", "ms": 21674, "tentativi": 1, "risparmio_car": 10244, "quando": "2026-12-31 15:59:19"}
-{"tipo": "richiesta", "agente": "ses_d336110d9ffdam5dxlIveJSPvR", "politica": "auto", "rotta": "riserva", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-1214-free", "ms": 2142, "tentativi": 1, "quando": "2026-12-31 16:01:40"}
-{"tipo": "richiesta", "agente": "ses_d336110d9ffdam5dxlIveJSPvR", "politica": "auto", "rotta": "riserva", "provider": "orcarouter", "modello": "deepseek/deepseek-v4.1-flash-1214-free", "ms": 3141, "tentativi": 1, "risparmio_car": 10244, "quando": "2026-12-31 16:01:41"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 25388, "quando": "2026-12-31 16:04:29"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2882, "quando": "2026-12-31 16:04:32"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 1817, "quando": "2026-12-31 16:04:35"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 4608, "quando": "2026-12-31 16:04:41"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3498, "quando": "2026-12-31 16:04:46"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2797, "quando": "2026-12-31 16:04:50"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2398, "quando": "2026-12-31 16:04:56"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2534, "quando": "2026-12-31 16:05:11"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2670, "quando": "2026-12-31 16:05:17"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 4019, "quando": "2026-12-31 16:05:23"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3874, "quando": "2026-12-31 16:05:29"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 1897, "quando": "2026-12-31 16:05:32"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 9128, "quando": "2026-12-31 16:05:45"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 2026, "quando": "2026-12-31 16:05:48"}
-{"tipo": "richiesta", "agente": "test-nvidia-nvidia/nemotron-3-ultra-550b-a55b-0a001395", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 1116, "quando": "2026-12-31 16:05:52"}
-{"tipo": "igiene", "agente": "test-nvidia-nvidia/nemotron-3.5-lightning-30b-a3b-f5a3a7ef", "rotta": "motore", "nota": "ragionatore senza budget, niente seconda generazione", "quando": "2026-12-31 16:05:53"}
-{"tipo": "richiesta", "agente": "test-nvidia-nvidia/nemotron-3.5-lightning-30b-a3b-f5a3a7ef", "politica": "nvidia/nemotron-3.5-lightning-30b-a3b", "rotta": "motore", "modello": "nvidia/nemotron-3.5-lightning-30b-a3b", "ms": 1649, "quando": "2026-12-31 16:05:53"}
-{"tipo": "richiesta", "agente": "test-septorlabs-deepseek-v4.1-flash-free-432d7721", "politica": "auto", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 18272, "tentativi": 1, "quando": "2026-12-31 16:06:42"}
-{"tipo": "richiesta", "agente": "test-septorlabs-qwen3.8-27b-free-60221508", "politica": "auto", "rotta": "riserva", "provider": "septorlabs", "modello": "qwen3.8-27b-free", "ms": 1414, "tentativi": 1, "quando": "2026-12-31 16:06:43"}
-{"tipo": "errore-riserva", "provider": "opencode", "modello": "glm-5.3-flash-free", "errore": "altro", "codice": 400, "tentativo": 1, "quando": "2026-12-31 16:06:44"}
-{"tipo": "richiesta", "agente": "test-septorlabs-glm-5.3-flash-free-295e7e81", "politica": "auto", "rotta": "riserva", "provider": "pollinationsfree", "modello": "openai-fast", "ms": 3319, "tentativi": 2, "quando": "2026-12-31 16:06:46"}
-{"tipo": "richiesta", "agente": "test-septorlabs-minimax-m3-free-be96c8c5", "politica": "auto", "rotta": "riserva", "provider": "septorlabs", "modello": "minimax-m3-free", "ms": 2097, "tentativi": 1, "quando": "2026-12-31 16:06:48"}
-{"tipo": "richiesta", "agente": "test-septorlabs-qwen3.8-flash-free-f465ebe6", "politica": "auto", "rotta": "riserva", "provider": "septorlabs", "modello": "qwen3.8-flash-free", "ms": 2868, "tentativi": 1, "quando": "2026-12-31 16:06:51"}
-{"tipo": "richiesta", "agente": "test-septorlabs-mimo-v2.6-flash-free-64208fda", "politica": "auto", "rotta": "riserva", "provider": "septorlabs", "modello": "mimo-v2.6-flash-free", "ms": 2395, "tentativi": 1, "quando": "2026-12-31 16:06:54"}
-{"tipo": "errore-riserva", "provider": "nvidia", "modello": "nvidia/nemotron-3.5-bolt-e4b", "errore": "timeout", "tentativo": 1, "quando": "2026-12-31 16:06:54"}
-{"tipo": "richiesta", "agente": "test-nvidia-nvidia/nemotron-3.5-bolt-e4b-369bda9a", "politica": "auto", "rotta": "riserva", "provider": "pollinationsfree", "modello": "openai-fast", "ms": 61433, "tentativi": 2, "quando": "2026-12-31 16:06:55"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 8189, "quando": "2026-12-31 16:07:05"}
-{"tipo": "compressione", "nota": "motore: 42396 -> 30236 caratteri (-29%)", "quando": "2026-12-31 16:07:07"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 1971, "quando": "2026-12-31 16:07:09"}
-{"tipo": "compressione", "nota": "motore: 54733 -> 42573 caratteri (-22%)", "quando": "2026-12-31 16:07:10"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3523, "quando": "2026-12-31 16:07:14"}
-{"tipo": "compressione", "nota": "motore: 54795 -> 30475 caratteri (-44%)", "quando": "2026-12-31 16:07:15"}
-{"tipo": "richiesta", "agente": "ses_d458061eaffd9nmOBHAX0sfvLU", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 3180, "quando": "2026-12-31 16:07:18"}
-{"tipo": "richiesta", "agente": "ses_d2ef7b2cfffe6HIkYOgwjZgbub", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 45069, "quando": "2027-01-01 12:36:01"}
-{"tipo": "richiesta", "agente": "ses_d2ef7b2cfffe6HIkYOgwjZgbub", "politica": "nvidia/nemotron-3-ultra-550b-a55b", "rotta": "motore", "modello": "nvidia/nemotron-3-ultra-550b-a55b", "ms": 45070, "quando": "2027-01-01 12:36:01"}
-{"tipo": "richiesta", "agente": "ses_d2ef6bc7bffeJguYq19c20xEDm", "politica": "auto", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 14213, "tentativi": 1, "quando": "2027-01-01 12:36:33"}
-{"tipo": "richiesta", "agente": "ses_d2ef6bc7bffeJguYq19c20xEDm", "politica": "auto", "rotta": "riserva", "provider": "septorlabs", "modello": "deepseek-v4.1-flash-free", "ms": 23465, "tentativi": 1, "risparmio_car": 10244, "quando": "2027-01-01 12:36:42"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:00"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:01"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:01"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:02"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:02"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:03"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:03"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:04"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:05"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:05"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:06"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:08"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:09"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:09"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:10"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:11"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:11"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:12"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:13"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:13"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:14"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:15"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:15"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:16"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:18"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:18"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:19"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:20"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:20"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:21"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:21"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:22"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:22"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:23"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:23"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:24"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:24"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:25"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:25"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:26"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:28"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:29"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 3, "quando": "2026-11-04 14:43:29"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:30"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:30"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:31"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:31"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:32"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:32"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:33"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:33"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:34"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:34"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:35"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:35"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:36"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:38"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:39"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:39"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:40"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:40"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:41"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:41"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:42"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:42"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:43"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:44"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:44"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 2, "quando": "2026-11-04 14:43:45"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:45"}
+{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:46"}
+{"tipo": "richiesta", "agente": "cervello-bab8b59dd620090c", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7536, "quando": "2026-11-04 14:43:56"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13613, "quando": "2026-11-04 14:45:05"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 4846, "quando": "2026-11-04 14:45:16"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 10184, "quando": "2026-11-04 14:45:30"}
+{"tipo": "richiesta", "agente": "cervello-b097ea0562032648", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 3595, "quando": "2026-11-04 15:15:00"}
+{"tipo": "richiesta", "agente": "cervello-b097ea0562032648", "politica": "auto", "rotta": "riserva", "provider": "tokenharbor", "modello": "deepseek-v4-flash:free", "ms": 58014, "tentativi": 1, "risparmio_car": 14912, "quando": "2026-11-04 15:15:54"}
+{"tipo": "richiesta", "agente": "cervello-b097ea0562032648", "politica": "auto", "rotta": "riserva", "provider": "tokenharbor", "modello": "deepseek-v4-flash:free", "ms": 92425, "tentativi": 1, "risparmio_car": 14912, "quando": "2026-11-04 15:17:29"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 2555, "quando": "2026-11-04 15:31:10"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 4085, "quando": "2026-11-04 15:31:17"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 24712, "quando": "2026-11-04 15:32:12"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 6733, "quando": "2026-11-04 15:32:24"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 79474, "quando": "2026-11-04 15:32:41"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 19977, "quando": "2026-11-04 15:32:46"}
+{"tipo": "cache", "agente": "cervello-168fedf2616d6d39", "rotta": "cache", "ms": 0, "quando": "2026-11-04 15:33:35"}
+{"tipo": "cache", "agente": "cervello-a6329df7ee2e09f2", "rotta": "cache", "ms": 0, "quando": "2026-11-04 15:33:40"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7802, "quando": "2026-11-04 15:33:44"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 19809, "quando": "2026-11-04 15:34:21"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 35765, "quando": "2026-11-04 15:35:00"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 18007, "quando": "2026-11-04 15:35:21"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 29513, "quando": "2026-11-04 15:35:25"}
+{"tipo": "richiesta", "agente": "cervello-bab8b59dd620090c", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 1869, "quando": "2026-11-04 15:35:41"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 55200, "quando": "2026-11-04 15:36:19"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 43226, "quando": "2026-11-04 15:36:26"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7468, "quando": "2026-11-04 15:36:35"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "tokenharbor", "modello": "deepseek-v4-flash:free", "ms": 91883, "tentativi": 1, "risparmio_car": 38957, "quando": "2026-11-04 15:37:55"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "tokenharbor", "modello": "deepseek-v4-flash:free", "ms": 48626, "tentativi": 1, "risparmio_car": 38957, "quando": "2026-11-04 15:38:47"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 12924, "quando": "2026-11-04 15:39:03"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 20959, "quando": "2026-11-04 15:39:27"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 24057, "quando": "2026-11-04 15:39:55"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 6290, "quando": "2026-11-04 15:44:14"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13010, "quando": "2026-11-04 15:44:22"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 12896, "quando": "2026-11-04 15:44:38"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 3522, "quando": "2026-11-04 15:44:42"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 7191, "quando": "2026-11-04 16:20:45"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 6815, "quando": "2026-11-04 16:20:47"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 4019, "quando": "2026-11-04 16:21:23"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 2174, "quando": "2026-11-04 16:21:30"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 5384, "quando": "2026-11-04 16:21:36"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 1855, "quando": "2026-11-04 16:21:39"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 2020, "quando": "2026-11-04 16:21:43"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 5550, "quando": "2026-11-04 16:21:49"}
+{"tipo": "cache", "agente": "cervello-168fedf2616d6d39", "rotta": "cache", "ms": 0, "quando": "2026-11-04 16:22:38"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 6167, "quando": "2026-11-04 16:22:45"}
+{"tipo": "richiesta", "agente": "cervello-168fedf2616d6d39", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 5571, "quando": "2026-11-04 16:27:57"}
+{"tipo": "hot-reload", "nota": "lista ricaricata: 54 provider", "quando": "2026-11-13 23:13:13"}
+{"tipo": "sentinella", "nota": "fonti quote aggiornate: FREE-LLM-API-Provider (push 2026-11-13) · awesome-freellm-apis (push 2026-11-13) — ricontrollare portiere_quote.txt", "quando": "2026-11-13 23:39:29"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 19016, "quando": "2026-11-13 23:39:47"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 99304, "tentativi": 1, "risparmio_car": 18021, "quando": "2026-11-13 23:41:54"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 10099, "quando": "2026-11-13 23:42:06"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 19562, "quando": "2026-11-13 23:42:29"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 97758, "tentativi": 1, "risparmio_car": 18021, "quando": "2026-11-13 23:44:09"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 95389, "tentativi": 1, "risparmio_car": 18021, "quando": "2026-11-13 23:45:53"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 27026, "quando": "2026-11-13 23:46:25"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 125161, "tentativi": 1, "risparmio_car": 18021, "quando": "2026-11-13 23:48:33"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 24269, "quando": "2026-11-13 23:49:00"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 60558, "quando": "2026-11-13 23:50:58"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 9010, "quando": "2026-11-13 23:52:11"}
+{"tipo": "compressione", "nota": "motore: 50735 -> 3318 caratteri (-93%)", "quando": "2026-11-13 23:54:00"}
+{"tipo": "richiesta", "agente": "prova-compressione", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 58167, "quando": "2026-11-13 23:54:58"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 18012, "quando": "2026-11-14 00:01:15"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 18979, "quando": "2026-11-14 00:01:16"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 36875, "quando": "2026-11-14 00:01:54"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "pollinations", "modello": "openai-fast", "ms": 107037, "tentativi": 1, "quando": "2026-11-14 00:01:59"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 41838, "quando": "2026-11-14 00:02:37"}
+{"tipo": "errore-riserva", "provider": "pollinationsfree", "modello": "openai-fast", "errore": "timeout", "tentativo": 1, "quando": "2026-11-14 00:02:47"}
+{"tipo": "errore-riserva", "provider": "cloudflare", "modello": "eaf31752-a074-441f-8b70-d593255d2811", "errore": "altro", "codice": 400, "tentativo": 2, "quando": "2026-11-14 00:02:47"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "riserva", "provider": "simplellm", "modello": "free-Llama-3.1-8B-Instruct", "ms": 151552, "tentativi": 3, "quando": "2026-11-14 00:02:48"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 12378, "quando": "2026-11-14 00:02:51"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 9474, "quando": "2026-11-14 00:03:02"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8410, "quando": "2026-11-14 00:03:11"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 13813, "quando": "2026-11-14 00:03:26"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8051, "quando": "2026-11-14 00:03:36"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 8317, "quando": "2026-11-14 00:03:45"}
+{"tipo": "richiesta", "agente": "cervello-a6329df7ee2e09f2", "politica": "auto", "rotta": "motore", "modello": "auto", "ms": 49131, "quando": "2026-11-14 00:04:35"}
+{"tipo": "errore-riserva", "provider": "dreamprompting", "modello": "google/gemini-3.1-flash-lite", "errore": "contesto", "codice": 413, "tentativo": 1, "quando": "2026-11-14 01:59:06"}
+{"tipo": "errore-riserva", "provider": "kilo", "modello": "google/gemini-3.1-flash-lite", "errore": "chiave", "codice": 401, "tentativo": 2, "quando": "2026-11-14 01:59:07"}
+{"tipo": "errore-riserva", "provider": "blockrun", "modello": "google/gemini-3.1-flash-lite", "errore": "breve", "codice": 402, "tentativo": 4, "quando": "2026-11-14 01:59:14"}
+{"tipo": "errore-riserva", "provider": "requesty", "modello": "google/gemini-3.1-flash-lite", "errore": "breve", "codice": 402, "tentativo": 5, "quando": "2026-11-14 01:59:15"}
+{"tipo": "fallita", "agente": "vision-reel-test", "politica": "google/gemini-3.1-flash-lite", "rotta": "nessuna", "quando": "2026-11-14 01:59:15"}
