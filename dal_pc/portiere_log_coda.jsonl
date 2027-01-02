@@ -1,4 +1,3 @@
-{"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 0, "quando": "2026-11-04 14:43:42"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:43"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:44"}
 {"tipo": "cache", "agente": "cervello-bab8b59dd620090c", "rotta": "cache", "ms": 1, "quando": "2026-11-04 14:43:44"}
@@ -148,3 +147,4 @@
 {"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "pollinationsfree", "modello": "openai-fast", "ms": 5952, "tentativi": 1, "quando": "2027-01-02 12:22:24"}
 {"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "pollinationsfree", "modello": "openai-fast", "ms": 8450, "tentativi": 1, "quando": "2027-01-02 12:23:13"}
 {"tipo": "richiesta", "agente": "cervello-fc80c19f3f342ce9", "politica": "auto", "rotta": "riserva", "provider": "pollinationsfree", "modello": "openai-fast", "ms": 7527, "tentativi": 1, "quando": "2027-01-02 12:24:07"}
+{"tipo": "richiesta", "agente": "test-gemini-41517", "politica": "auto", "rotta": "riserva", "provider": "gemini", "modello": "gemini-flash-lite-latest", "ms": 3799, "tentativi": 1, "quando": "2027-01-02 12:24:35"}
